@@ -160,6 +160,13 @@ def branch_merge(state: dict, branch: str) -> dict:
     return known
 
 
+def merges_due(state: dict) -> bool:
+    """Whether a branch with shots main does not have yet is due to be asked about again."""
+    waiting = {v.get("branch") for vs in state["shots"].values() for v in vs if not v.get("mainCommit")}
+    return any(time.time() - state["branches"].get(b, {}).get("checked", 0) >= BRANCH_RECHECK
+               for b in waiting if b not in (None, "", "main", "detached"))
+
+
 def settle_merges(state: dict) -> None:
     """Mark shots whose code main now has. A branch shot counts once its PR merged, with the squash commit as its main commit."""
     for versions in state["shots"].values():
@@ -319,7 +326,7 @@ def main(argv=None) -> int:
         taken = ingest(state)
         main_head = refresh_main(state)
         moved = main_head != state.get("mainSeen")
-        if taken or moved or args.force or state.get("published") is None or state.get("pending"):
+        if taken or moved or args.force or state.get("published") is None or state.get("pending") or merges_due(state):
             settle_merges(state)
             prune_versions(state)
             board = manifest(state, main_head)
