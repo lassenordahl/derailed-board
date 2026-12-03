@@ -326,6 +326,9 @@ def main(argv=None) -> int:
         taken = ingest(state)
         main_head = refresh_main(state)
         moved = main_head != state.get("mainSeen")
+        page = hashlib.sha256((HERE / "index.html").read_bytes()).hexdigest()
+        if page != state.get("pageSeen"):  # an edit to the page alone publishes too
+            state["pending"] = True
         if taken or moved or args.force or state.get("published") is None or state.get("pending") or merges_due(state):
             settle_merges(state)
             prune_versions(state)
@@ -335,6 +338,7 @@ def main(argv=None) -> int:
             publish(state, board, force=args.force)
             state["pending"] = not _same(state, board)
             state["mainSeen"] = main_head
+            state["pageSeen"] = page
             if taken:
                 log(f"took {taken} new standard shot(s)")
         save_state(state)
