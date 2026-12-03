@@ -172,9 +172,13 @@ def settle_merges(state: dict) -> None:
     for versions in state["shots"].values():
         for v in versions:
             if v.get("mainCommit"):
+                if v.get("branch") in (None, "", "detached"):
+                    v["branch"] = "main"
                 continue
             if on_main(v.get("commit", "")):
                 v["merged"], v["mainCommit"] = True, v["commit"]
+                if v.get("branch") in (None, "", "detached"):
+                    v["branch"] = "main"  # shot from a checkout of main itself
             elif v.get("branch") not in (None, "", "main", "detached"):
                 merge = branch_merge(state, v["branch"])
                 if merge.get("merged") and merge.get("mergeCommit"):
