@@ -1,0 +1,4171 @@
+{
+ "main": "58c11392",
+ "subjects": [
+  {
+   "id": "model_loco_p42",
+   "title": "Genesis P42",
+   "group": "Locomotives",
+   "updated": "2026-12-03T16:12:12+00:00",
+   "stale": null,
+   "angles": [
+    {
+     "id": "outside",
+     "title": "Outside, front three-quarter",
+     "main": 0,
+     "versions": [
+      {
+       "full": "img/model_loco_p42/outside/20261203T161212Z.webp",
+       "thumb": "img/model_loco_p42/outside/20261203T161212Z.t.webp",
+       "at": "2026-12-03T16:12:12+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "car-lab"
+      }
+     ]
+    },
+    {
+     "id": "side",
+     "title": "Broadside",
+     "main": 0,
+     "versions": [
+      {
+       "full": "img/model_loco_p42/side/20261203T161212Z.webp",
+       "thumb": "img/model_loco_p42/side/20261203T161212Z.t.webp",
+       "at": "2026-12-03T16:12:12+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "car-lab"
+      }
+     ]
+    },
+    {
+     "id": "aisle",
+     "title": "Inside, down the aisle",
+     "main": 0,
+     "versions": [
+      {
+       "full": "img/model_loco_p42/aisle/20261203T161212Z.webp",
+       "thumb": "img/model_loco_p42/aisle/20261203T161212Z.t.webp",
+       "at": "2026-12-03T16:12:12+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "car-lab"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "model_loco_northern",
+   "title": "Northern 4-8-4",
+   "group": "Locomotives",
+   "updated": "2026-12-03T16:12:12+00:00",
+   "stale": null,
+   "angles": [
+    {
+     "id": "outside",
+     "title": "Outside, front three-quarter",
+     "main": 0,
+     "versions": [
+      {
+       "full": "img/model_loco_northern/outside/20261203T161212Z.webp",
+       "thumb": "img/model_loco_northern/outside/20261203T161212Z.t.webp",
+       "at": "2026-12-03T16:12:12+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "car-lab"
+      }
+     ]
+    },
+    {
+     "id": "side",
+     "title": "Broadside",
+     "main": 0,
+     "versions": [
+      {
+       "full": "img/model_loco_northern/side/20261203T161212Z.webp",
+       "thumb": "img/model_loco_northern/side/20261203T161212Z.t.webp",
+       "at": "2026-12-03T16:12:12+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "car-lab"
+      }
+     ]
+    },
+    {
+     "id": "aisle",
+     "title": "Inside, down the aisle",
+     "main": 0,
+     "versions": [
+      {
+       "full": "img/model_loco_northern/aisle/20261203T161212Z.webp",
+       "thumb": "img/model_loco_northern/aisle/20261203T161212Z.t.webp",
+       "at": "2026-12-03T16:12:12+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "car-lab"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "model_loco_f7",
+   "title": "Streamliner F7",
+   "group": "Locomotives",
+   "updated": "2026-12-03T16:12:12+00:00",
+   "stale": null,
+   "angles": [
+    {
+     "id": "outside",
+     "title": "Outside, front three-quarter",
+     "main": 0,
+     "versions": [
+      {
+       "full": "img/model_loco_f7/outside/20261203T161212Z.webp",
+       "thumb": "img/model_loco_f7/outside/20261203T161212Z.t.webp",
+       "at": "2026-12-03T16:12:12+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "car-lab"
+      }
+     ]
+    },
+    {
+     "id": "side",
+     "title": "Broadside",
+     "main": 0,
+     "versions": [
+      {
+       "full": "img/model_loco_f7/side/20261203T161212Z.webp",
+       "thumb": "img/model_loco_f7/side/20261203T161212Z.t.webp",
+       "at": "2026-12-03T16:12:12+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "car-lab"
+      }
+     ]
+    },
+    {
+     "id": "aisle",
+     "title": "Inside, down the aisle",
+     "main": 0,
+     "versions": [
+      {
+       "full": "img/model_loco_f7/aisle/20261203T161212Z.webp",
+       "thumb": "img/model_loco_f7/aisle/20261203T161212Z.t.webp",
+       "at": "2026-12-03T16:12:12+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "car-lab"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "boxing_car_bout",
+   "title": "Boxing car, a challenger waiting, the heroes in use",
+   "group": "Cars",
+   "updated": "2026-12-03T16:12:12+00:00",
+   "stale": {
+    "commits": 2,
+    "at": "2026-12-05T19:11:12Z",
+    "change": "Remodel the boxing referee in the character style language (#1132)"
+   },
+   "angles": [
+    {
+     "id": "outside",
+     "title": "Outside, front three-quarter",
+     "main": 0,
+     "versions": [
+      {
+       "full": "img/boxing_car_bout/outside/20261203T161212Z.webp",
+       "thumb": "img/boxing_car_bout/outside/20261203T161212Z.t.webp",
+       "at": "2026-12-03T16:12:12+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "car-lab"
+      }
+     ]
+    },
+    {
+     "id": "side",
+     "title": "Broadside",
+     "main": 0,
+     "versions": [
+      {
+       "full": "img/boxing_car_bout/side/20261203T161212Z.webp",
+       "thumb": "img/boxing_car_bout/side/20261203T161212Z.t.webp",
+       "at": "2026-12-03T16:12:12+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "car-lab"
+      }
+     ]
+    },
+    {
+     "id": "aisle",
+     "title": "Inside, down the aisle",
+     "main": 0,
+     "versions": [
+      {
+       "full": "img/boxing_car_bout/aisle/20261203T161212Z.webp",
+       "thumb": "img/boxing_car_bout/aisle/20261203T161212Z.t.webp",
+       "at": "2026-12-03T16:12:12+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "car-lab"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "boxing_car",
+   "title": "Boxing car, no challenger",
+   "group": "Cars",
+   "updated": "2026-12-03T23:17:51+00:00",
+   "stale": {
+    "commits": 2,
+    "at": "2026-12-05T19:11:12Z",
+    "change": "Remodel the boxing referee in the character style language (#1132)"
+   },
+   "angles": [
+    {
+     "id": "outside",
+     "title": "Outside, front three-quarter",
+     "main": 1,
+     "versions": [
+      {
+       "full": "img/boxing_car/outside/20261203T231751Z.webp",
+       "thumb": "img/boxing_car/outside/20261203T231751Z.t.webp",
+       "at": "2026-12-03T23:17:51+00:00",
+       "branch": "codex/coachbuilt-medical",
+       "commit": "ee50c8bc",
+       "merged": false,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/boxing_car/outside/20261203T161212Z.webp",
+       "thumb": "img/boxing_car/outside/20261203T161212Z.t.webp",
+       "at": "2026-12-03T16:12:12+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "car-lab"
+      }
+     ]
+    },
+    {
+     "id": "side",
+     "title": "Broadside",
+     "main": 1,
+     "versions": [
+      {
+       "full": "img/boxing_car/side/20261203T231751Z.webp",
+       "thumb": "img/boxing_car/side/20261203T231751Z.t.webp",
+       "at": "2026-12-03T23:17:51+00:00",
+       "branch": "codex/coachbuilt-medical",
+       "commit": "ee50c8bc",
+       "merged": false,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/boxing_car/side/20261203T161212Z.webp",
+       "thumb": "img/boxing_car/side/20261203T161212Z.t.webp",
+       "at": "2026-12-03T16:12:12+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "car-lab"
+      }
+     ]
+    },
+    {
+     "id": "aisle",
+     "title": "Inside, down the aisle",
+     "main": 1,
+     "versions": [
+      {
+       "full": "img/boxing_car/aisle/20261203T231751Z.webp",
+       "thumb": "img/boxing_car/aisle/20261203T231751Z.t.webp",
+       "at": "2026-12-03T23:17:51+00:00",
+       "branch": "codex/coachbuilt-medical",
+       "commit": "ee50c8bc",
+       "merged": false,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/boxing_car/aisle/20261203T161212Z.webp",
+       "thumb": "img/boxing_car/aisle/20261203T161212Z.t.webp",
+       "at": "2026-12-03T16:12:12+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "car-lab"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cafe_car_service",
+   "title": "Cafe car mid-service",
+   "group": "Cars",
+   "updated": "2026-12-03T16:12:12+00:00",
+   "stale": {
+    "commits": 1,
+    "at": "2026-12-04T12:14:00-05:00",
+    "change": "Make clay pigment opt-in and keep trees and booth cushions solid (#1094)"
+   },
+   "angles": [
+    {
+     "id": "outside",
+     "title": "Outside, front three-quarter",
+     "main": 0,
+     "versions": [
+      {
+       "full": "img/cafe_car_service/outside/20261203T161212Z.webp",
+       "thumb": "img/cafe_car_service/outside/20261203T161212Z.t.webp",
+       "at": "2026-12-03T16:12:12+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "car-lab"
+      }
+     ]
+    },
+    {
+     "id": "side",
+     "title": "Broadside",
+     "main": 0,
+     "versions": [
+      {
+       "full": "img/cafe_car_service/side/20261203T161212Z.webp",
+       "thumb": "img/cafe_car_service/side/20261203T161212Z.t.webp",
+       "at": "2026-12-03T16:12:12+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "car-lab"
+      }
+     ]
+    },
+    {
+     "id": "aisle",
+     "title": "Inside, down the aisle",
+     "main": 0,
+     "versions": [
+      {
+       "full": "img/cafe_car_service/aisle/20261203T161212Z.webp",
+       "thumb": "img/cafe_car_service/aisle/20261203T161212Z.t.webp",
+       "at": "2026-12-03T16:12:12+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "car-lab"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "casino_car",
+   "title": "Casino car",
+   "group": "Cars",
+   "updated": "2026-12-03T16:12:12+00:00",
+   "stale": {
+    "commits": 2,
+    "at": "2026-12-05T06:46:49Z",
+    "change": "Burn down batch five hard prop joint offenders (#1122)"
+   },
+   "angles": [
+    {
+     "id": "outside",
+     "title": "Outside, front three-quarter",
+     "main": 0,
+     "versions": [
+      {
+       "full": "img/casino_car/outside/20261203T161212Z.webp",
+       "thumb": "img/casino_car/outside/20261203T161212Z.t.webp",
+       "at": "2026-12-03T16:12:12+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "car-lab"
+      }
+     ]
+    },
+    {
+     "id": "side",
+     "title": "Broadside",
+     "main": 0,
+     "versions": [
+      {
+       "full": "img/casino_car/side/20261203T161212Z.webp",
+       "thumb": "img/casino_car/side/20261203T161212Z.t.webp",
+       "at": "2026-12-03T16:12:12+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "car-lab"
+      }
+     ]
+    },
+    {
+     "id": "aisle",
+     "title": "Inside, down the aisle",
+     "main": 0,
+     "versions": [
+      {
+       "full": "img/casino_car/aisle/20261203T161212Z.webp",
+       "thumb": "img/casino_car/aisle/20261203T161212Z.t.webp",
+       "at": "2026-12-03T16:12:12+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "car-lab"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "classic_economy",
+   "title": "Economy (classic)",
+   "group": "Cars",
+   "updated": "2026-12-03T16:12:12+00:00",
+   "stale": {
+    "commits": 1,
+    "at": "2026-12-04T15:17:39Z",
+    "change": "Add secondary-motion sway primitive and hanging lamps (#1098)"
+   },
+   "angles": [
+    {
+     "id": "outside",
+     "title": "Outside, front three-quarter",
+     "main": 0,
+     "versions": [
+      {
+       "full": "img/classic_economy/outside/20261203T161212Z.webp",
+       "thumb": "img/classic_economy/outside/20261203T161212Z.t.webp",
+       "at": "2026-12-03T16:12:12+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "car-lab"
+      }
+     ]
+    },
+    {
+     "id": "side",
+     "title": "Broadside",
+     "main": 0,
+     "versions": [
+      {
+       "full": "img/classic_economy/side/20261203T161212Z.webp",
+       "thumb": "img/classic_economy/side/20261203T161212Z.t.webp",
+       "at": "2026-12-03T16:12:12+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "car-lab"
+      }
+     ]
+    },
+    {
+     "id": "aisle",
+     "title": "Inside, down the aisle",
+     "main": 0,
+     "versions": [
+      {
+       "full": "img/classic_economy/aisle/20261203T161212Z.webp",
+       "thumb": "img/classic_economy/aisle/20261203T161212Z.t.webp",
+       "at": "2026-12-03T16:12:12+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "car-lab"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "classic_first",
+   "title": "First Class (classic)",
+   "group": "Cars",
+   "updated": "2026-12-03T16:12:12+00:00",
+   "stale": {
+    "commits": 1,
+    "at": "2026-12-04T15:17:39Z",
+    "change": "Add secondary-motion sway primitive and hanging lamps (#1098)"
+   },
+   "angles": [
+    {
+     "id": "outside",
+     "title": "Outside, front three-quarter",
+     "main": 0,
+     "versions": [
+      {
+       "full": "img/classic_first/outside/20261203T161212Z.webp",
+       "thumb": "img/classic_first/outside/20261203T161212Z.t.webp",
+       "at": "2026-12-03T16:12:12+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "car-lab"
+      }
+     ]
+    },
+    {
+     "id": "side",
+     "title": "Broadside",
+     "main": 0,
+     "versions": [
+      {
+       "full": "img/classic_first/side/20261203T161212Z.webp",
+       "thumb": "img/classic_first/side/20261203T161212Z.t.webp",
+       "at": "2026-12-03T16:12:12+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "car-lab"
+      }
+     ]
+    },
+    {
+     "id": "aisle",
+     "title": "Inside, down the aisle",
+     "main": 0,
+     "versions": [
+      {
+       "full": "img/classic_first/aisle/20261203T161212Z.webp",
+       "thumb": "img/classic_first/aisle/20261203T161212Z.t.webp",
+       "at": "2026-12-03T16:12:12+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "car-lab"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "greenhouse_car_jungle",
+   "title": "Greenhouse, full grown",
+   "group": "Cars",
+   "updated": "2026-12-03T22:01:57+00:00",
+   "stale": {
+    "commits": 1,
+    "at": "2026-12-04T15:17:39Z",
+    "change": "Add secondary-motion sway primitive and hanging lamps (#1098)"
+   },
+   "angles": [
+    {
+     "id": "outside",
+     "title": "Outside, front three-quarter",
+     "main": 1,
+     "versions": [
+      {
+       "full": "img/greenhouse_car_jungle/outside/20261203T220157Z.webp",
+       "thumb": "img/greenhouse_car_jungle/outside/20261203T220157Z.t.webp",
+       "at": "2026-12-03T22:01:57+00:00",
+       "branch": "codex/spa-sauna-sod",
+       "commit": "a4d1c610",
+       "merged": true,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/greenhouse_car_jungle/outside/20261203T214822Z.webp",
+       "thumb": "img/greenhouse_car_jungle/outside/20261203T214822Z.t.webp",
+       "at": "2026-12-03T21:48:22+00:00",
+       "branch": "codex/spa-sauna-sod",
+       "commit": "a4d1c610",
+       "merged": true,
+       "dirty": false,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/greenhouse_car_jungle/outside/20261203T161212Z.webp",
+       "thumb": "img/greenhouse_car_jungle/outside/20261203T161212Z.t.webp",
+       "at": "2026-12-03T16:12:12+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "car-lab"
+      }
+     ]
+    },
+    {
+     "id": "side",
+     "title": "Broadside",
+     "main": 1,
+     "versions": [
+      {
+       "full": "img/greenhouse_car_jungle/side/20261203T220157Z.webp",
+       "thumb": "img/greenhouse_car_jungle/side/20261203T220157Z.t.webp",
+       "at": "2026-12-03T22:01:57+00:00",
+       "branch": "codex/spa-sauna-sod",
+       "commit": "a4d1c610",
+       "merged": true,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/greenhouse_car_jungle/side/20261203T214822Z.webp",
+       "thumb": "img/greenhouse_car_jungle/side/20261203T214822Z.t.webp",
+       "at": "2026-12-03T21:48:22+00:00",
+       "branch": "codex/spa-sauna-sod",
+       "commit": "a4d1c610",
+       "merged": true,
+       "dirty": false,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/greenhouse_car_jungle/side/20261203T161212Z.webp",
+       "thumb": "img/greenhouse_car_jungle/side/20261203T161212Z.t.webp",
+       "at": "2026-12-03T16:12:12+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "car-lab"
+      }
+     ]
+    },
+    {
+     "id": "aisle",
+     "title": "Inside, down the aisle",
+     "main": 1,
+     "versions": [
+      {
+       "full": "img/greenhouse_car_jungle/aisle/20261203T220157Z.webp",
+       "thumb": "img/greenhouse_car_jungle/aisle/20261203T220157Z.t.webp",
+       "at": "2026-12-03T22:01:57+00:00",
+       "branch": "codex/spa-sauna-sod",
+       "commit": "a4d1c610",
+       "merged": true,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/greenhouse_car_jungle/aisle/20261203T214822Z.webp",
+       "thumb": "img/greenhouse_car_jungle/aisle/20261203T214822Z.t.webp",
+       "at": "2026-12-03T21:48:22+00:00",
+       "branch": "codex/spa-sauna-sod",
+       "commit": "a4d1c610",
+       "merged": true,
+       "dirty": false,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/greenhouse_car_jungle/aisle/20261203T161212Z.webp",
+       "thumb": "img/greenhouse_car_jungle/aisle/20261203T161212Z.t.webp",
+       "at": "2026-12-03T16:12:12+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "car-lab"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "greenhouse_car_half",
+   "title": "Greenhouse, half grown",
+   "group": "Cars",
+   "updated": "2026-12-03T16:12:12+00:00",
+   "stale": {
+    "commits": 1,
+    "at": "2026-12-04T15:17:39Z",
+    "change": "Add secondary-motion sway primitive and hanging lamps (#1098)"
+   },
+   "angles": [
+    {
+     "id": "outside",
+     "title": "Outside, front three-quarter",
+     "main": 0,
+     "versions": [
+      {
+       "full": "img/greenhouse_car_half/outside/20261203T161212Z.webp",
+       "thumb": "img/greenhouse_car_half/outside/20261203T161212Z.t.webp",
+       "at": "2026-12-03T16:12:12+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "car-lab"
+      }
+     ]
+    },
+    {
+     "id": "side",
+     "title": "Broadside",
+     "main": 0,
+     "versions": [
+      {
+       "full": "img/greenhouse_car_half/side/20261203T161212Z.webp",
+       "thumb": "img/greenhouse_car_half/side/20261203T161212Z.t.webp",
+       "at": "2026-12-03T16:12:12+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "car-lab"
+      }
+     ]
+    },
+    {
+     "id": "aisle",
+     "title": "Inside, down the aisle",
+     "main": 0,
+     "versions": [
+      {
+       "full": "img/greenhouse_car_half/aisle/20261203T161212Z.webp",
+       "thumb": "img/greenhouse_car_half/aisle/20261203T161212Z.t.webp",
+       "at": "2026-12-03T16:12:12+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "car-lab"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "greenhouse_car",
+   "title": "Greenhouse, seedlings",
+   "group": "Cars",
+   "updated": "2026-12-04T00:54:19+00:00",
+   "stale": {
+    "commits": 1,
+    "at": "2026-12-04T15:17:39Z",
+    "change": "Add secondary-motion sway primitive and hanging lamps (#1098)"
+   },
+   "angles": [
+    {
+     "id": "outside",
+     "title": "Outside, front three-quarter",
+     "main": 6,
+     "versions": [
+      {
+       "full": "img/greenhouse_car/outside/20261204T005419Z.webp",
+       "thumb": "img/greenhouse_car/outside/20261204T005419Z.t.webp",
+       "at": "2026-12-04T00:54:19+00:00",
+       "branch": "codex/diner-body",
+       "commit": "8937e063",
+       "merged": true,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/greenhouse_car/outside/20261204T005230Z.webp",
+       "thumb": "img/greenhouse_car/outside/20261204T005230Z.t.webp",
+       "at": "2026-12-04T00:52:30+00:00",
+       "branch": "codex/hospital-car",
+       "commit": "ee66d561",
+       "merged": false,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/greenhouse_car/outside/20261204T004851Z.webp",
+       "thumb": "img/greenhouse_car/outside/20261204T004851Z.t.webp",
+       "at": "2026-12-04T00:48:51+00:00",
+       "branch": "codex/hospital-car",
+       "commit": "ee66d561",
+       "merged": false,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/greenhouse_car/outside/20261204T001709Z.webp",
+       "thumb": "img/greenhouse_car/outside/20261204T001709Z.t.webp",
+       "at": "2026-12-04T00:17:09+00:00",
+       "branch": "codex/hospital-car",
+       "commit": "8937e063",
+       "merged": true,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/greenhouse_car/outside/20261204T001312Z.webp",
+       "thumb": "img/greenhouse_car/outside/20261204T001312Z.t.webp",
+       "at": "2026-12-04T00:13:12+00:00",
+       "branch": "codex/hospital-car",
+       "commit": "8937e063",
+       "merged": true,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/greenhouse_car/outside/20261204T000049Z.webp",
+       "thumb": "img/greenhouse_car/outside/20261204T000049Z.t.webp",
+       "at": "2026-12-04T00:00:49+00:00",
+       "branch": "codex/hospital-car",
+       "commit": "8937e063",
+       "merged": true,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/greenhouse_car/outside/20261203T161212Z.webp",
+       "thumb": "img/greenhouse_car/outside/20261203T161212Z.t.webp",
+       "at": "2026-12-03T16:12:12+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "car-lab"
+      }
+     ]
+    },
+    {
+     "id": "side",
+     "title": "Broadside",
+     "main": 6,
+     "versions": [
+      {
+       "full": "img/greenhouse_car/side/20261204T005419Z.webp",
+       "thumb": "img/greenhouse_car/side/20261204T005419Z.t.webp",
+       "at": "2026-12-04T00:54:19+00:00",
+       "branch": "codex/diner-body",
+       "commit": "8937e063",
+       "merged": true,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/greenhouse_car/side/20261204T005230Z.webp",
+       "thumb": "img/greenhouse_car/side/20261204T005230Z.t.webp",
+       "at": "2026-12-04T00:52:30+00:00",
+       "branch": "codex/hospital-car",
+       "commit": "ee66d561",
+       "merged": false,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/greenhouse_car/side/20261204T004851Z.webp",
+       "thumb": "img/greenhouse_car/side/20261204T004851Z.t.webp",
+       "at": "2026-12-04T00:48:51+00:00",
+       "branch": "codex/hospital-car",
+       "commit": "ee66d561",
+       "merged": false,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/greenhouse_car/side/20261204T001709Z.webp",
+       "thumb": "img/greenhouse_car/side/20261204T001709Z.t.webp",
+       "at": "2026-12-04T00:17:09+00:00",
+       "branch": "codex/hospital-car",
+       "commit": "8937e063",
+       "merged": true,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/greenhouse_car/side/20261204T001312Z.webp",
+       "thumb": "img/greenhouse_car/side/20261204T001312Z.t.webp",
+       "at": "2026-12-04T00:13:12+00:00",
+       "branch": "codex/hospital-car",
+       "commit": "8937e063",
+       "merged": true,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/greenhouse_car/side/20261204T000049Z.webp",
+       "thumb": "img/greenhouse_car/side/20261204T000049Z.t.webp",
+       "at": "2026-12-04T00:00:49+00:00",
+       "branch": "codex/hospital-car",
+       "commit": "8937e063",
+       "merged": true,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/greenhouse_car/side/20261203T161212Z.webp",
+       "thumb": "img/greenhouse_car/side/20261203T161212Z.t.webp",
+       "at": "2026-12-03T16:12:12+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "car-lab"
+      }
+     ]
+    },
+    {
+     "id": "aisle",
+     "title": "Inside, down the aisle",
+     "main": 6,
+     "versions": [
+      {
+       "full": "img/greenhouse_car/aisle/20261204T005419Z.webp",
+       "thumb": "img/greenhouse_car/aisle/20261204T005419Z.t.webp",
+       "at": "2026-12-04T00:54:19+00:00",
+       "branch": "codex/diner-body",
+       "commit": "8937e063",
+       "merged": true,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/greenhouse_car/aisle/20261204T005230Z.webp",
+       "thumb": "img/greenhouse_car/aisle/20261204T005230Z.t.webp",
+       "at": "2026-12-04T00:52:30+00:00",
+       "branch": "codex/hospital-car",
+       "commit": "ee66d561",
+       "merged": false,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/greenhouse_car/aisle/20261204T004851Z.webp",
+       "thumb": "img/greenhouse_car/aisle/20261204T004851Z.t.webp",
+       "at": "2026-12-04T00:48:51+00:00",
+       "branch": "codex/hospital-car",
+       "commit": "ee66d561",
+       "merged": false,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/greenhouse_car/aisle/20261204T001709Z.webp",
+       "thumb": "img/greenhouse_car/aisle/20261204T001709Z.t.webp",
+       "at": "2026-12-04T00:17:09+00:00",
+       "branch": "codex/hospital-car",
+       "commit": "8937e063",
+       "merged": true,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/greenhouse_car/aisle/20261204T001312Z.webp",
+       "thumb": "img/greenhouse_car/aisle/20261204T001312Z.t.webp",
+       "at": "2026-12-04T00:13:12+00:00",
+       "branch": "codex/hospital-car",
+       "commit": "8937e063",
+       "merged": true,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/greenhouse_car/aisle/20261204T000049Z.webp",
+       "thumb": "img/greenhouse_car/aisle/20261204T000049Z.t.webp",
+       "at": "2026-12-04T00:00:49+00:00",
+       "branch": "codex/hospital-car",
+       "commit": "8937e063",
+       "merged": true,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/greenhouse_car/aisle/20261203T161212Z.webp",
+       "thumb": "img/greenhouse_car/aisle/20261203T161212Z.t.webp",
+       "at": "2026-12-03T16:12:12+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "car-lab"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "model_intercity_cafe",
+   "title": "Intercity Cafe Car",
+   "group": "Cars",
+   "updated": "2026-12-03T16:12:12+00:00",
+   "stale": {
+    "commits": 1,
+    "at": "2026-12-04T12:14:00-05:00",
+    "change": "Make clay pigment opt-in and keep trees and booth cushions solid (#1094)"
+   },
+   "angles": [
+    {
+     "id": "outside",
+     "title": "Outside, front three-quarter",
+     "main": 0,
+     "versions": [
+      {
+       "full": "img/model_intercity_cafe/outside/20261203T161212Z.webp",
+       "thumb": "img/model_intercity_cafe/outside/20261203T161212Z.t.webp",
+       "at": "2026-12-03T16:12:12+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "car-lab"
+      }
+     ]
+    },
+    {
+     "id": "side",
+     "title": "Broadside",
+     "main": 0,
+     "versions": [
+      {
+       "full": "img/model_intercity_cafe/side/20261203T161212Z.webp",
+       "thumb": "img/model_intercity_cafe/side/20261203T161212Z.t.webp",
+       "at": "2026-12-03T16:12:12+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "car-lab"
+      }
+     ]
+    },
+    {
+     "id": "aisle",
+     "title": "Inside, down the aisle",
+     "main": 0,
+     "versions": [
+      {
+       "full": "img/model_intercity_cafe/aisle/20261203T161212Z.webp",
+       "thumb": "img/model_intercity_cafe/aisle/20261203T161212Z.t.webp",
+       "at": "2026-12-03T16:12:12+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "car-lab"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "model_intercity_coach",
+   "title": "Intercity Coach",
+   "group": "Cars",
+   "updated": "2026-12-03T23:17:51+00:00",
+   "stale": null,
+   "angles": [
+    {
+     "id": "outside",
+     "title": "Outside, front three-quarter",
+     "main": 1,
+     "versions": [
+      {
+       "full": "img/model_intercity_coach/outside/20261203T231751Z.webp",
+       "thumb": "img/model_intercity_coach/outside/20261203T231751Z.t.webp",
+       "at": "2026-12-03T23:17:51+00:00",
+       "branch": "codex/coachbuilt-medical",
+       "commit": "ee50c8bc",
+       "merged": false,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/model_intercity_coach/outside/20261203T161212Z.webp",
+       "thumb": "img/model_intercity_coach/outside/20261203T161212Z.t.webp",
+       "at": "2026-12-03T16:12:12+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "car-lab"
+      }
+     ]
+    },
+    {
+     "id": "side",
+     "title": "Broadside",
+     "main": 1,
+     "versions": [
+      {
+       "full": "img/model_intercity_coach/side/20261203T231751Z.webp",
+       "thumb": "img/model_intercity_coach/side/20261203T231751Z.t.webp",
+       "at": "2026-12-03T23:17:51+00:00",
+       "branch": "codex/coachbuilt-medical",
+       "commit": "ee50c8bc",
+       "merged": false,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/model_intercity_coach/side/20261203T161212Z.webp",
+       "thumb": "img/model_intercity_coach/side/20261203T161212Z.t.webp",
+       "at": "2026-12-03T16:12:12+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "car-lab"
+      }
+     ]
+    },
+    {
+     "id": "aisle",
+     "title": "Inside, down the aisle",
+     "main": 1,
+     "versions": [
+      {
+       "full": "img/model_intercity_coach/aisle/20261203T231751Z.webp",
+       "thumb": "img/model_intercity_coach/aisle/20261203T231751Z.t.webp",
+       "at": "2026-12-03T23:17:51+00:00",
+       "branch": "codex/coachbuilt-medical",
+       "commit": "ee50c8bc",
+       "merged": false,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/model_intercity_coach/aisle/20261203T161212Z.webp",
+       "thumb": "img/model_intercity_coach/aisle/20261203T161212Z.t.webp",
+       "at": "2026-12-03T16:12:12+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "car-lab"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "model_intercity_coach_restrooms",
+   "title": "Intercity Coach: Restrooms",
+   "group": "Cars",
+   "updated": "2026-12-03T16:12:12+00:00",
+   "stale": {
+    "commits": 1,
+    "at": "2026-12-11T01:03:51-05:00",
+    "change": "Sinks and clogged toilets flood onto the car's wet floor (#1191)"
+   },
+   "angles": [
+    {
+     "id": "outside",
+     "title": "Outside, front three-quarter",
+     "main": 0,
+     "versions": [
+      {
+       "full": "img/model_intercity_coach_restrooms/outside/20261203T161212Z.webp",
+       "thumb": "img/model_intercity_coach_restrooms/outside/20261203T161212Z.t.webp",
+       "at": "2026-12-03T16:12:12+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "car-lab"
+      }
+     ]
+    },
+    {
+     "id": "side",
+     "title": "Broadside",
+     "main": 0,
+     "versions": [
+      {
+       "full": "img/model_intercity_coach_restrooms/side/20261203T161212Z.webp",
+       "thumb": "img/model_intercity_coach_restrooms/side/20261203T161212Z.t.webp",
+       "at": "2026-12-03T16:12:12+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "car-lab"
+      }
+     ]
+    },
+    {
+     "id": "aisle",
+     "title": "Inside, down the aisle",
+     "main": 0,
+     "versions": [
+      {
+       "full": "img/model_intercity_coach_restrooms/aisle/20261203T161212Z.webp",
+       "thumb": "img/model_intercity_coach_restrooms/aisle/20261203T161212Z.t.webp",
+       "at": "2026-12-03T16:12:12+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "car-lab"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "model_intercity_first",
+   "title": "Intercity First Class",
+   "group": "Cars",
+   "updated": "2026-12-03T16:12:12+00:00",
+   "stale": null,
+   "angles": [
+    {
+     "id": "outside",
+     "title": "Outside, front three-quarter",
+     "main": 0,
+     "versions": [
+      {
+       "full": "img/model_intercity_first/outside/20261203T161212Z.webp",
+       "thumb": "img/model_intercity_first/outside/20261203T161212Z.t.webp",
+       "at": "2026-12-03T16:12:12+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "car-lab"
+      }
+     ]
+    },
+    {
+     "id": "side",
+     "title": "Broadside",
+     "main": 0,
+     "versions": [
+      {
+       "full": "img/model_intercity_first/side/20261203T161212Z.webp",
+       "thumb": "img/model_intercity_first/side/20261203T161212Z.t.webp",
+       "at": "2026-12-03T16:12:12+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "car-lab"
+      }
+     ]
+    },
+    {
+     "id": "aisle",
+     "title": "Inside, down the aisle",
+     "main": 0,
+     "versions": [
+      {
+       "full": "img/model_intercity_first/aisle/20261203T161212Z.webp",
+       "thumb": "img/model_intercity_first/aisle/20261203T161212Z.t.webp",
+       "at": "2026-12-03T16:12:12+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "car-lab"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kitchen_car",
+   "title": "Kitchen car",
+   "group": "Cars",
+   "updated": "2026-12-04T01:20:15+00:00",
+   "stale": {
+    "commits": 6,
+    "at": "2026-12-11T01:03:51-05:00",
+    "change": "Sinks and clogged toilets flood onto the car's wet floor (#1191)"
+   },
+   "angles": [
+    {
+     "id": "outside",
+     "title": "Outside, front three-quarter",
+     "main": 5,
+     "versions": [
+      {
+       "full": "img/kitchen_car/outside/20261204T012015Z.webp",
+       "thumb": "img/kitchen_car/outside/20261204T012015Z.t.webp",
+       "at": "2026-12-04T01:20:15+00:00",
+       "branch": "codex/diner-body",
+       "commit": "8937e063",
+       "merged": true,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/kitchen_car/outside/20261204T010115Z.webp",
+       "thumb": "img/kitchen_car/outside/20261204T010115Z.t.webp",
+       "at": "2026-12-04T01:01:15+00:00",
+       "branch": "codex/diner-body",
+       "commit": "8937e063",
+       "merged": true,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/kitchen_car/outside/20261204T005923Z.webp",
+       "thumb": "img/kitchen_car/outside/20261204T005923Z.t.webp",
+       "at": "2026-12-04T00:59:23+00:00",
+       "branch": "codex/diner-body",
+       "commit": "8937e063",
+       "merged": true,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/kitchen_car/outside/20261204T005419Z.webp",
+       "thumb": "img/kitchen_car/outside/20261204T005419Z.t.webp",
+       "at": "2026-12-04T00:54:19+00:00",
+       "branch": "codex/diner-body",
+       "commit": "8937e063",
+       "merged": true,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/kitchen_car/outside/20261203T220157Z.webp",
+       "thumb": "img/kitchen_car/outside/20261203T220157Z.t.webp",
+       "at": "2026-12-03T22:01:57+00:00",
+       "branch": "codex/spa-sauna-sod",
+       "commit": "a4d1c610",
+       "merged": true,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/kitchen_car/outside/20261203T214822Z.webp",
+       "thumb": "img/kitchen_car/outside/20261203T214822Z.t.webp",
+       "at": "2026-12-03T21:48:22+00:00",
+       "branch": "codex/spa-sauna-sod",
+       "commit": "a4d1c610",
+       "merged": true,
+       "dirty": false,
+       "pr": null,
+       "tool": "car-lab"
+      }
+     ]
+    },
+    {
+     "id": "side",
+     "title": "Broadside",
+     "main": 5,
+     "versions": [
+      {
+       "full": "img/kitchen_car/side/20261204T012015Z.webp",
+       "thumb": "img/kitchen_car/side/20261204T012015Z.t.webp",
+       "at": "2026-12-04T01:20:15+00:00",
+       "branch": "codex/diner-body",
+       "commit": "8937e063",
+       "merged": true,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/kitchen_car/side/20261204T010115Z.webp",
+       "thumb": "img/kitchen_car/side/20261204T010115Z.t.webp",
+       "at": "2026-12-04T01:01:15+00:00",
+       "branch": "codex/diner-body",
+       "commit": "8937e063",
+       "merged": true,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/kitchen_car/side/20261204T005923Z.webp",
+       "thumb": "img/kitchen_car/side/20261204T005923Z.t.webp",
+       "at": "2026-12-04T00:59:23+00:00",
+       "branch": "codex/diner-body",
+       "commit": "8937e063",
+       "merged": true,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/kitchen_car/side/20261204T005419Z.webp",
+       "thumb": "img/kitchen_car/side/20261204T005419Z.t.webp",
+       "at": "2026-12-04T00:54:19+00:00",
+       "branch": "codex/diner-body",
+       "commit": "8937e063",
+       "merged": true,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/kitchen_car/side/20261203T220157Z.webp",
+       "thumb": "img/kitchen_car/side/20261203T220157Z.t.webp",
+       "at": "2026-12-03T22:01:57+00:00",
+       "branch": "codex/spa-sauna-sod",
+       "commit": "a4d1c610",
+       "merged": true,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/kitchen_car/side/20261203T214822Z.webp",
+       "thumb": "img/kitchen_car/side/20261203T214822Z.t.webp",
+       "at": "2026-12-03T21:48:22+00:00",
+       "branch": "codex/spa-sauna-sod",
+       "commit": "a4d1c610",
+       "merged": true,
+       "dirty": false,
+       "pr": null,
+       "tool": "car-lab"
+      }
+     ]
+    },
+    {
+     "id": "aisle",
+     "title": "Inside, down the aisle",
+     "main": 5,
+     "versions": [
+      {
+       "full": "img/kitchen_car/aisle/20261204T012015Z.webp",
+       "thumb": "img/kitchen_car/aisle/20261204T012015Z.t.webp",
+       "at": "2026-12-04T01:20:15+00:00",
+       "branch": "codex/diner-body",
+       "commit": "8937e063",
+       "merged": true,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/kitchen_car/aisle/20261204T010115Z.webp",
+       "thumb": "img/kitchen_car/aisle/20261204T010115Z.t.webp",
+       "at": "2026-12-04T01:01:15+00:00",
+       "branch": "codex/diner-body",
+       "commit": "8937e063",
+       "merged": true,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/kitchen_car/aisle/20261204T005923Z.webp",
+       "thumb": "img/kitchen_car/aisle/20261204T005923Z.t.webp",
+       "at": "2026-12-04T00:59:23+00:00",
+       "branch": "codex/diner-body",
+       "commit": "8937e063",
+       "merged": true,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/kitchen_car/aisle/20261204T005419Z.webp",
+       "thumb": "img/kitchen_car/aisle/20261204T005419Z.t.webp",
+       "at": "2026-12-04T00:54:19+00:00",
+       "branch": "codex/diner-body",
+       "commit": "8937e063",
+       "merged": true,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/kitchen_car/aisle/20261203T220157Z.webp",
+       "thumb": "img/kitchen_car/aisle/20261203T220157Z.t.webp",
+       "at": "2026-12-03T22:01:57+00:00",
+       "branch": "codex/spa-sauna-sod",
+       "commit": "a4d1c610",
+       "merged": true,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/kitchen_car/aisle/20261203T214822Z.webp",
+       "thumb": "img/kitchen_car/aisle/20261203T214822Z.t.webp",
+       "at": "2026-12-03T21:48:22+00:00",
+       "branch": "codex/spa-sauna-sod",
+       "commit": "a4d1c610",
+       "merged": true,
+       "dirty": false,
+       "pr": null,
+       "tool": "car-lab"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mail_car",
+   "title": "Mail car",
+   "group": "Cars",
+   "updated": "2026-12-03T16:12:12+00:00",
+   "stale": {
+    "commits": 3,
+    "at": "2026-12-05T07:38:59Z",
+    "change": "Burn down batch four hard prop joint offenders (#1121)"
+   },
+   "angles": [
+    {
+     "id": "outside",
+     "title": "Outside, front three-quarter",
+     "main": 0,
+     "versions": [
+      {
+       "full": "img/mail_car/outside/20261203T161212Z.webp",
+       "thumb": "img/mail_car/outside/20261203T161212Z.t.webp",
+       "at": "2026-12-03T16:12:12+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "car-lab"
+      }
+     ]
+    },
+    {
+     "id": "side",
+     "title": "Broadside",
+     "main": 0,
+     "versions": [
+      {
+       "full": "img/mail_car/side/20261203T161212Z.webp",
+       "thumb": "img/mail_car/side/20261203T161212Z.t.webp",
+       "at": "2026-12-03T16:12:12+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "car-lab"
+      }
+     ]
+    },
+    {
+     "id": "aisle",
+     "title": "Inside, down the aisle",
+     "main": 0,
+     "versions": [
+      {
+       "full": "img/mail_car/aisle/20261203T161212Z.webp",
+       "thumb": "img/mail_car/aisle/20261203T161212Z.t.webp",
+       "at": "2026-12-03T16:12:12+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "car-lab"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mail_car_stop",
+   "title": "Mail car at a stop, sorted, the chute down and a pouch caught",
+   "group": "Cars",
+   "updated": "2026-12-03T16:12:12+00:00",
+   "stale": {
+    "commits": 3,
+    "at": "2026-12-05T07:38:59Z",
+    "change": "Burn down batch four hard prop joint offenders (#1121)"
+   },
+   "angles": [
+    {
+     "id": "outside",
+     "title": "Outside, front three-quarter",
+     "main": 0,
+     "versions": [
+      {
+       "full": "img/mail_car_stop/outside/20261203T161212Z.webp",
+       "thumb": "img/mail_car_stop/outside/20261203T161212Z.t.webp",
+       "at": "2026-12-03T16:12:12+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "car-lab"
+      }
+     ]
+    },
+    {
+     "id": "side",
+     "title": "Broadside",
+     "main": 0,
+     "versions": [
+      {
+       "full": "img/mail_car_stop/side/20261203T161212Z.webp",
+       "thumb": "img/mail_car_stop/side/20261203T161212Z.t.webp",
+       "at": "2026-12-03T16:12:12+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "car-lab"
+      }
+     ]
+    },
+    {
+     "id": "aisle",
+     "title": "Inside, down the aisle",
+     "main": 0,
+     "versions": [
+      {
+       "full": "img/mail_car_stop/aisle/20261203T161212Z.webp",
+       "thumb": "img/mail_car_stop/aisle/20261203T161212Z.t.webp",
+       "at": "2026-12-03T16:12:12+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "car-lab"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "medical_car",
+   "title": "Medical car",
+   "group": "Cars",
+   "updated": "2026-12-04T00:52:30+00:00",
+   "stale": {
+    "commits": 5,
+    "at": "2026-12-11T01:03:51-05:00",
+    "change": "Sinks and clogged toilets flood onto the car's wet floor (#1191)"
+   },
+   "angles": [
+    {
+     "id": "outside",
+     "title": "Outside, front three-quarter",
+     "main": 6,
+     "versions": [
+      {
+       "full": "img/medical_car/outside/20261204T005230Z.webp",
+       "thumb": "img/medical_car/outside/20261204T005230Z.t.webp",
+       "at": "2026-12-04T00:52:30+00:00",
+       "branch": "codex/hospital-car",
+       "commit": "ee66d561",
+       "merged": false,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/medical_car/outside/20261204T004851Z.webp",
+       "thumb": "img/medical_car/outside/20261204T004851Z.t.webp",
+       "at": "2026-12-04T00:48:51+00:00",
+       "branch": "codex/hospital-car",
+       "commit": "ee66d561",
+       "merged": false,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/medical_car/outside/20261204T001709Z.webp",
+       "thumb": "img/medical_car/outside/20261204T001709Z.t.webp",
+       "at": "2026-12-04T00:17:09+00:00",
+       "branch": "codex/hospital-car",
+       "commit": "8937e063",
+       "merged": true,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/medical_car/outside/20261204T001312Z.webp",
+       "thumb": "img/medical_car/outside/20261204T001312Z.t.webp",
+       "at": "2026-12-04T00:13:12+00:00",
+       "branch": "codex/hospital-car",
+       "commit": "8937e063",
+       "merged": true,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/medical_car/outside/20261204T000049Z.webp",
+       "thumb": "img/medical_car/outside/20261204T000049Z.t.webp",
+       "at": "2026-12-04T00:00:49+00:00",
+       "branch": "codex/hospital-car",
+       "commit": "8937e063",
+       "merged": true,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/medical_car/outside/20261203T235835Z.webp",
+       "thumb": "img/medical_car/outside/20261203T235835Z.t.webp",
+       "at": "2026-12-03T23:58:35+00:00",
+       "branch": "codex/hospital-car",
+       "commit": "8937e063",
+       "merged": true,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/medical_car/outside/20261203T161212Z.webp",
+       "thumb": "img/medical_car/outside/20261203T161212Z.t.webp",
+       "at": "2026-12-03T16:12:12+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "car-lab"
+      }
+     ]
+    },
+    {
+     "id": "side",
+     "title": "Broadside",
+     "main": 6,
+     "versions": [
+      {
+       "full": "img/medical_car/side/20261204T005230Z.webp",
+       "thumb": "img/medical_car/side/20261204T005230Z.t.webp",
+       "at": "2026-12-04T00:52:30+00:00",
+       "branch": "codex/hospital-car",
+       "commit": "ee66d561",
+       "merged": false,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/medical_car/side/20261204T004851Z.webp",
+       "thumb": "img/medical_car/side/20261204T004851Z.t.webp",
+       "at": "2026-12-04T00:48:51+00:00",
+       "branch": "codex/hospital-car",
+       "commit": "ee66d561",
+       "merged": false,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/medical_car/side/20261204T001709Z.webp",
+       "thumb": "img/medical_car/side/20261204T001709Z.t.webp",
+       "at": "2026-12-04T00:17:09+00:00",
+       "branch": "codex/hospital-car",
+       "commit": "8937e063",
+       "merged": true,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/medical_car/side/20261204T001312Z.webp",
+       "thumb": "img/medical_car/side/20261204T001312Z.t.webp",
+       "at": "2026-12-04T00:13:12+00:00",
+       "branch": "codex/hospital-car",
+       "commit": "8937e063",
+       "merged": true,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/medical_car/side/20261204T000049Z.webp",
+       "thumb": "img/medical_car/side/20261204T000049Z.t.webp",
+       "at": "2026-12-04T00:00:49+00:00",
+       "branch": "codex/hospital-car",
+       "commit": "8937e063",
+       "merged": true,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/medical_car/side/20261203T235835Z.webp",
+       "thumb": "img/medical_car/side/20261203T235835Z.t.webp",
+       "at": "2026-12-03T23:58:35+00:00",
+       "branch": "codex/hospital-car",
+       "commit": "8937e063",
+       "merged": true,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/medical_car/side/20261203T161212Z.webp",
+       "thumb": "img/medical_car/side/20261203T161212Z.t.webp",
+       "at": "2026-12-03T16:12:12+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "car-lab"
+      }
+     ]
+    },
+    {
+     "id": "aisle",
+     "title": "Inside, down the aisle",
+     "main": 6,
+     "versions": [
+      {
+       "full": "img/medical_car/aisle/20261204T005230Z.webp",
+       "thumb": "img/medical_car/aisle/20261204T005230Z.t.webp",
+       "at": "2026-12-04T00:52:30+00:00",
+       "branch": "codex/hospital-car",
+       "commit": "ee66d561",
+       "merged": false,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/medical_car/aisle/20261204T004851Z.webp",
+       "thumb": "img/medical_car/aisle/20261204T004851Z.t.webp",
+       "at": "2026-12-04T00:48:51+00:00",
+       "branch": "codex/hospital-car",
+       "commit": "ee66d561",
+       "merged": false,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/medical_car/aisle/20261204T001709Z.webp",
+       "thumb": "img/medical_car/aisle/20261204T001709Z.t.webp",
+       "at": "2026-12-04T00:17:09+00:00",
+       "branch": "codex/hospital-car",
+       "commit": "8937e063",
+       "merged": true,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/medical_car/aisle/20261204T001312Z.webp",
+       "thumb": "img/medical_car/aisle/20261204T001312Z.t.webp",
+       "at": "2026-12-04T00:13:12+00:00",
+       "branch": "codex/hospital-car",
+       "commit": "8937e063",
+       "merged": true,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/medical_car/aisle/20261204T000049Z.webp",
+       "thumb": "img/medical_car/aisle/20261204T000049Z.t.webp",
+       "at": "2026-12-04T00:00:49+00:00",
+       "branch": "codex/hospital-car",
+       "commit": "8937e063",
+       "merged": true,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/medical_car/aisle/20261203T235835Z.webp",
+       "thumb": "img/medical_car/aisle/20261203T235835Z.t.webp",
+       "at": "2026-12-03T23:58:35+00:00",
+       "branch": "codex/hospital-car",
+       "commit": "8937e063",
+       "merged": true,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/medical_car/aisle/20261203T161212Z.webp",
+       "thumb": "img/medical_car/aisle/20261203T161212Z.t.webp",
+       "at": "2026-12-03T16:12:12+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "car-lab"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "model_panorama_first",
+   "title": "Panorama Car",
+   "group": "Cars",
+   "updated": "2026-12-03T23:17:51+00:00",
+   "stale": null,
+   "angles": [
+    {
+     "id": "outside",
+     "title": "Outside, front three-quarter",
+     "main": 1,
+     "versions": [
+      {
+       "full": "img/model_panorama_first/outside/20261203T231751Z.webp",
+       "thumb": "img/model_panorama_first/outside/20261203T231751Z.t.webp",
+       "at": "2026-12-03T23:17:51+00:00",
+       "branch": "codex/coachbuilt-medical",
+       "commit": "ee50c8bc",
+       "merged": false,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/model_panorama_first/outside/20261203T161212Z.webp",
+       "thumb": "img/model_panorama_first/outside/20261203T161212Z.t.webp",
+       "at": "2026-12-03T16:12:12+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "car-lab"
+      }
+     ]
+    },
+    {
+     "id": "side",
+     "title": "Broadside",
+     "main": 1,
+     "versions": [
+      {
+       "full": "img/model_panorama_first/side/20261203T231751Z.webp",
+       "thumb": "img/model_panorama_first/side/20261203T231751Z.t.webp",
+       "at": "2026-12-03T23:17:51+00:00",
+       "branch": "codex/coachbuilt-medical",
+       "commit": "ee50c8bc",
+       "merged": false,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/model_panorama_first/side/20261203T161212Z.webp",
+       "thumb": "img/model_panorama_first/side/20261203T161212Z.t.webp",
+       "at": "2026-12-03T16:12:12+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "car-lab"
+      }
+     ]
+    },
+    {
+     "id": "aisle",
+     "title": "Inside, down the aisle",
+     "main": 1,
+     "versions": [
+      {
+       "full": "img/model_panorama_first/aisle/20261203T231751Z.webp",
+       "thumb": "img/model_panorama_first/aisle/20261203T231751Z.t.webp",
+       "at": "2026-12-03T23:17:51+00:00",
+       "branch": "codex/coachbuilt-medical",
+       "commit": "ee50c8bc",
+       "merged": false,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/model_panorama_first/aisle/20261203T161212Z.webp",
+       "thumb": "img/model_panorama_first/aisle/20261203T161212Z.t.webp",
+       "at": "2026-12-03T16:12:12+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "car-lab"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "spa_car",
+   "title": "Spa car",
+   "group": "Cars",
+   "updated": "2026-12-04T00:54:19+00:00",
+   "stale": {
+    "commits": 5,
+    "at": "2026-12-11T01:03:51-05:00",
+    "change": "Sinks and clogged toilets flood onto the car's wet floor (#1191)"
+   },
+   "angles": [
+    {
+     "id": "outside",
+     "title": "Outside, front three-quarter",
+     "main": 6,
+     "versions": [
+      {
+       "full": "img/spa_car/outside/20261204T005419Z.webp",
+       "thumb": "img/spa_car/outside/20261204T005419Z.t.webp",
+       "at": "2026-12-04T00:54:19+00:00",
+       "branch": "codex/diner-body",
+       "commit": "8937e063",
+       "merged": true,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/spa_car/outside/20261204T005230Z.webp",
+       "thumb": "img/spa_car/outside/20261204T005230Z.t.webp",
+       "at": "2026-12-04T00:52:30+00:00",
+       "branch": "codex/hospital-car",
+       "commit": "ee66d561",
+       "merged": false,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/spa_car/outside/20261204T004851Z.webp",
+       "thumb": "img/spa_car/outside/20261204T004851Z.t.webp",
+       "at": "2026-12-04T00:48:51+00:00",
+       "branch": "codex/hospital-car",
+       "commit": "ee66d561",
+       "merged": false,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/spa_car/outside/20261204T001709Z.webp",
+       "thumb": "img/spa_car/outside/20261204T001709Z.t.webp",
+       "at": "2026-12-04T00:17:09+00:00",
+       "branch": "codex/hospital-car",
+       "commit": "8937e063",
+       "merged": true,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/spa_car/outside/20261204T001312Z.webp",
+       "thumb": "img/spa_car/outside/20261204T001312Z.t.webp",
+       "at": "2026-12-04T00:13:12+00:00",
+       "branch": "codex/hospital-car",
+       "commit": "8937e063",
+       "merged": true,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/spa_car/outside/20261204T000049Z.webp",
+       "thumb": "img/spa_car/outside/20261204T000049Z.t.webp",
+       "at": "2026-12-04T00:00:49+00:00",
+       "branch": "codex/hospital-car",
+       "commit": "8937e063",
+       "merged": true,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/spa_car/outside/20261203T230442Z.webp",
+       "thumb": "img/spa_car/outside/20261203T230442Z.t.webp",
+       "at": "2026-12-03T23:04:42+00:00",
+       "branch": "main",
+       "commit": "8937e063",
+       "merged": true,
+       "dirty": false,
+       "pr": null,
+       "tool": "car-lab"
+      }
+     ]
+    },
+    {
+     "id": "side",
+     "title": "Broadside",
+     "main": 6,
+     "versions": [
+      {
+       "full": "img/spa_car/side/20261204T005419Z.webp",
+       "thumb": "img/spa_car/side/20261204T005419Z.t.webp",
+       "at": "2026-12-04T00:54:19+00:00",
+       "branch": "codex/diner-body",
+       "commit": "8937e063",
+       "merged": true,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/spa_car/side/20261204T005230Z.webp",
+       "thumb": "img/spa_car/side/20261204T005230Z.t.webp",
+       "at": "2026-12-04T00:52:30+00:00",
+       "branch": "codex/hospital-car",
+       "commit": "ee66d561",
+       "merged": false,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/spa_car/side/20261204T004851Z.webp",
+       "thumb": "img/spa_car/side/20261204T004851Z.t.webp",
+       "at": "2026-12-04T00:48:51+00:00",
+       "branch": "codex/hospital-car",
+       "commit": "ee66d561",
+       "merged": false,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/spa_car/side/20261204T001709Z.webp",
+       "thumb": "img/spa_car/side/20261204T001709Z.t.webp",
+       "at": "2026-12-04T00:17:09+00:00",
+       "branch": "codex/hospital-car",
+       "commit": "8937e063",
+       "merged": true,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/spa_car/side/20261204T001312Z.webp",
+       "thumb": "img/spa_car/side/20261204T001312Z.t.webp",
+       "at": "2026-12-04T00:13:12+00:00",
+       "branch": "codex/hospital-car",
+       "commit": "8937e063",
+       "merged": true,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/spa_car/side/20261204T000049Z.webp",
+       "thumb": "img/spa_car/side/20261204T000049Z.t.webp",
+       "at": "2026-12-04T00:00:49+00:00",
+       "branch": "codex/hospital-car",
+       "commit": "8937e063",
+       "merged": true,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/spa_car/side/20261203T230442Z.webp",
+       "thumb": "img/spa_car/side/20261203T230442Z.t.webp",
+       "at": "2026-12-03T23:04:42+00:00",
+       "branch": "main",
+       "commit": "8937e063",
+       "merged": true,
+       "dirty": false,
+       "pr": null,
+       "tool": "car-lab"
+      }
+     ]
+    },
+    {
+     "id": "aisle",
+     "title": "Inside, down the aisle",
+     "main": 6,
+     "versions": [
+      {
+       "full": "img/spa_car/aisle/20261204T005419Z.webp",
+       "thumb": "img/spa_car/aisle/20261204T005419Z.t.webp",
+       "at": "2026-12-04T00:54:19+00:00",
+       "branch": "codex/diner-body",
+       "commit": "8937e063",
+       "merged": true,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/spa_car/aisle/20261204T005230Z.webp",
+       "thumb": "img/spa_car/aisle/20261204T005230Z.t.webp",
+       "at": "2026-12-04T00:52:30+00:00",
+       "branch": "codex/hospital-car",
+       "commit": "ee66d561",
+       "merged": false,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/spa_car/aisle/20261204T004851Z.webp",
+       "thumb": "img/spa_car/aisle/20261204T004851Z.t.webp",
+       "at": "2026-12-04T00:48:51+00:00",
+       "branch": "codex/hospital-car",
+       "commit": "ee66d561",
+       "merged": false,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/spa_car/aisle/20261204T001709Z.webp",
+       "thumb": "img/spa_car/aisle/20261204T001709Z.t.webp",
+       "at": "2026-12-04T00:17:09+00:00",
+       "branch": "codex/hospital-car",
+       "commit": "8937e063",
+       "merged": true,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/spa_car/aisle/20261204T001312Z.webp",
+       "thumb": "img/spa_car/aisle/20261204T001312Z.t.webp",
+       "at": "2026-12-04T00:13:12+00:00",
+       "branch": "codex/hospital-car",
+       "commit": "8937e063",
+       "merged": true,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/spa_car/aisle/20261204T000049Z.webp",
+       "thumb": "img/spa_car/aisle/20261204T000049Z.t.webp",
+       "at": "2026-12-04T00:00:49+00:00",
+       "branch": "codex/hospital-car",
+       "commit": "8937e063",
+       "merged": true,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/spa_car/aisle/20261203T230442Z.webp",
+       "thumb": "img/spa_car/aisle/20261203T230442Z.t.webp",
+       "at": "2026-12-03T23:04:42+00:00",
+       "branch": "main",
+       "commit": "8937e063",
+       "merged": true,
+       "dirty": false,
+       "pr": null,
+       "tool": "car-lab"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "spa_car_fire",
+   "title": "Spa car, the sauna fire spread into the woodwork",
+   "group": "Cars",
+   "updated": "2026-12-03T23:04:42+00:00",
+   "stale": {
+    "commits": 5,
+    "at": "2026-12-11T01:03:51-05:00",
+    "change": "Sinks and clogged toilets flood onto the car's wet floor (#1191)"
+   },
+   "angles": [
+    {
+     "id": "outside",
+     "title": "Outside, front three-quarter",
+     "main": 0,
+     "versions": [
+      {
+       "full": "img/spa_car_fire/outside/20261203T230442Z.webp",
+       "thumb": "img/spa_car_fire/outside/20261203T230442Z.t.webp",
+       "at": "2026-12-03T23:04:42+00:00",
+       "branch": "main",
+       "commit": "8937e063",
+       "merged": true,
+       "dirty": false,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/spa_car_fire/outside/20261203T161212Z.webp",
+       "thumb": "img/spa_car_fire/outside/20261203T161212Z.t.webp",
+       "at": "2026-12-03T16:12:12+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "car-lab"
+      }
+     ]
+    },
+    {
+     "id": "side",
+     "title": "Broadside",
+     "main": 0,
+     "versions": [
+      {
+       "full": "img/spa_car_fire/side/20261203T230442Z.webp",
+       "thumb": "img/spa_car_fire/side/20261203T230442Z.t.webp",
+       "at": "2026-12-03T23:04:42+00:00",
+       "branch": "main",
+       "commit": "8937e063",
+       "merged": true,
+       "dirty": false,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/spa_car_fire/side/20261203T161212Z.webp",
+       "thumb": "img/spa_car_fire/side/20261203T161212Z.t.webp",
+       "at": "2026-12-03T16:12:12+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "car-lab"
+      }
+     ]
+    },
+    {
+     "id": "aisle",
+     "title": "Inside, down the aisle",
+     "main": 0,
+     "versions": [
+      {
+       "full": "img/spa_car_fire/aisle/20261203T230442Z.webp",
+       "thumb": "img/spa_car_fire/aisle/20261203T230442Z.t.webp",
+       "at": "2026-12-03T23:04:42+00:00",
+       "branch": "main",
+       "commit": "8937e063",
+       "merged": true,
+       "dirty": false,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/spa_car_fire/aisle/20261203T161212Z.webp",
+       "thumb": "img/spa_car_fire/aisle/20261203T161212Z.t.webp",
+       "at": "2026-12-03T16:12:12+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "car-lab"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "model_metro_tokyo",
+   "title": "Subway Car (Tokyo)",
+   "group": "Cars",
+   "updated": "2026-12-11T05:40:41+00:00",
+   "stale": {
+    "commits": 1,
+    "at": "2026-12-11T00:53:38-05:00",
+    "change": "Passenger cars: fewer, chunkier grab rails, inboard and off the windows (#1189)"
+   },
+   "angles": [
+    {
+     "id": "outside",
+     "title": "Outside, front three-quarter",
+     "main": 3,
+     "versions": [
+      {
+       "full": "img/model_metro_tokyo/outside/20261211T054041Z.webp",
+       "thumb": "img/model_metro_tokyo/outside/20261211T054041Z.t.webp",
+       "at": "2026-12-11T05:40:41+00:00",
+       "branch": "codex/car-grab-rails",
+       "commit": "c6edca1b",
+       "merged": true,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/model_metro_tokyo/outside/20261211T052132Z.webp",
+       "thumb": "img/model_metro_tokyo/outside/20261211T052132Z.t.webp",
+       "at": "2026-12-11T05:21:32+00:00",
+       "branch": "codex/car-grab-rails",
+       "commit": "c6edca1b",
+       "merged": true,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/model_metro_tokyo/outside/20261211T051801Z.webp",
+       "thumb": "img/model_metro_tokyo/outside/20261211T051801Z.t.webp",
+       "at": "2026-12-11T05:18:01+00:00",
+       "branch": "codex/car-grab-rails",
+       "commit": "c6edca1b",
+       "merged": true,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/model_metro_tokyo/outside/20261203T161212Z.webp",
+       "thumb": "img/model_metro_tokyo/outside/20261203T161212Z.t.webp",
+       "at": "2026-12-03T16:12:12+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "car-lab"
+      }
+     ]
+    },
+    {
+     "id": "side",
+     "title": "Broadside",
+     "main": 3,
+     "versions": [
+      {
+       "full": "img/model_metro_tokyo/side/20261211T054041Z.webp",
+       "thumb": "img/model_metro_tokyo/side/20261211T054041Z.t.webp",
+       "at": "2026-12-11T05:40:41+00:00",
+       "branch": "codex/car-grab-rails",
+       "commit": "c6edca1b",
+       "merged": true,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/model_metro_tokyo/side/20261211T052132Z.webp",
+       "thumb": "img/model_metro_tokyo/side/20261211T052132Z.t.webp",
+       "at": "2026-12-11T05:21:32+00:00",
+       "branch": "codex/car-grab-rails",
+       "commit": "c6edca1b",
+       "merged": true,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/model_metro_tokyo/side/20261211T051801Z.webp",
+       "thumb": "img/model_metro_tokyo/side/20261211T051801Z.t.webp",
+       "at": "2026-12-11T05:18:01+00:00",
+       "branch": "codex/car-grab-rails",
+       "commit": "c6edca1b",
+       "merged": true,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/model_metro_tokyo/side/20261203T161212Z.webp",
+       "thumb": "img/model_metro_tokyo/side/20261203T161212Z.t.webp",
+       "at": "2026-12-03T16:12:12+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "car-lab"
+      }
+     ]
+    },
+    {
+     "id": "aisle",
+     "title": "Inside, down the aisle",
+     "main": 3,
+     "versions": [
+      {
+       "full": "img/model_metro_tokyo/aisle/20261211T054041Z.webp",
+       "thumb": "img/model_metro_tokyo/aisle/20261211T054041Z.t.webp",
+       "at": "2026-12-11T05:40:41+00:00",
+       "branch": "codex/car-grab-rails",
+       "commit": "c6edca1b",
+       "merged": true,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/model_metro_tokyo/aisle/20261211T052132Z.webp",
+       "thumb": "img/model_metro_tokyo/aisle/20261211T052132Z.t.webp",
+       "at": "2026-12-11T05:21:32+00:00",
+       "branch": "codex/car-grab-rails",
+       "commit": "c6edca1b",
+       "merged": true,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/model_metro_tokyo/aisle/20261211T051801Z.webp",
+       "thumb": "img/model_metro_tokyo/aisle/20261211T051801Z.t.webp",
+       "at": "2026-12-11T05:18:01+00:00",
+       "branch": "codex/car-grab-rails",
+       "commit": "c6edca1b",
+       "merged": true,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/model_metro_tokyo/aisle/20261203T161212Z.webp",
+       "thumb": "img/model_metro_tokyo/aisle/20261203T161212Z.t.webp",
+       "at": "2026-12-03T16:12:12+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "car-lab"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "model_subway_1970s",
+   "title": "Subway Car: Bench",
+   "group": "Cars",
+   "updated": "2026-12-11T05:40:41+00:00",
+   "stale": {
+    "commits": 1,
+    "at": "2026-12-11T00:53:38-05:00",
+    "change": "Passenger cars: fewer, chunkier grab rails, inboard and off the windows (#1189)"
+   },
+   "angles": [
+    {
+     "id": "outside",
+     "title": "Outside, front three-quarter",
+     "main": 3,
+     "versions": [
+      {
+       "full": "img/model_subway_1970s/outside/20261211T054041Z.webp",
+       "thumb": "img/model_subway_1970s/outside/20261211T054041Z.t.webp",
+       "at": "2026-12-11T05:40:41+00:00",
+       "branch": "codex/car-grab-rails",
+       "commit": "c6edca1b",
+       "merged": true,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/model_subway_1970s/outside/20261211T052132Z.webp",
+       "thumb": "img/model_subway_1970s/outside/20261211T052132Z.t.webp",
+       "at": "2026-12-11T05:21:32+00:00",
+       "branch": "codex/car-grab-rails",
+       "commit": "c6edca1b",
+       "merged": true,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/model_subway_1970s/outside/20261211T051801Z.webp",
+       "thumb": "img/model_subway_1970s/outside/20261211T051801Z.t.webp",
+       "at": "2026-12-11T05:18:01+00:00",
+       "branch": "codex/car-grab-rails",
+       "commit": "c6edca1b",
+       "merged": true,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/model_subway_1970s/outside/20261203T161212Z.webp",
+       "thumb": "img/model_subway_1970s/outside/20261203T161212Z.t.webp",
+       "at": "2026-12-03T16:12:12+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "car-lab"
+      }
+     ]
+    },
+    {
+     "id": "side",
+     "title": "Broadside",
+     "main": 3,
+     "versions": [
+      {
+       "full": "img/model_subway_1970s/side/20261211T054041Z.webp",
+       "thumb": "img/model_subway_1970s/side/20261211T054041Z.t.webp",
+       "at": "2026-12-11T05:40:41+00:00",
+       "branch": "codex/car-grab-rails",
+       "commit": "c6edca1b",
+       "merged": true,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/model_subway_1970s/side/20261211T052132Z.webp",
+       "thumb": "img/model_subway_1970s/side/20261211T052132Z.t.webp",
+       "at": "2026-12-11T05:21:32+00:00",
+       "branch": "codex/car-grab-rails",
+       "commit": "c6edca1b",
+       "merged": true,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/model_subway_1970s/side/20261211T051801Z.webp",
+       "thumb": "img/model_subway_1970s/side/20261211T051801Z.t.webp",
+       "at": "2026-12-11T05:18:01+00:00",
+       "branch": "codex/car-grab-rails",
+       "commit": "c6edca1b",
+       "merged": true,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/model_subway_1970s/side/20261203T161212Z.webp",
+       "thumb": "img/model_subway_1970s/side/20261203T161212Z.t.webp",
+       "at": "2026-12-03T16:12:12+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "car-lab"
+      }
+     ]
+    },
+    {
+     "id": "aisle",
+     "title": "Inside, down the aisle",
+     "main": 3,
+     "versions": [
+      {
+       "full": "img/model_subway_1970s/aisle/20261211T054041Z.webp",
+       "thumb": "img/model_subway_1970s/aisle/20261211T054041Z.t.webp",
+       "at": "2026-12-11T05:40:41+00:00",
+       "branch": "codex/car-grab-rails",
+       "commit": "c6edca1b",
+       "merged": true,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/model_subway_1970s/aisle/20261211T052132Z.webp",
+       "thumb": "img/model_subway_1970s/aisle/20261211T052132Z.t.webp",
+       "at": "2026-12-11T05:21:32+00:00",
+       "branch": "codex/car-grab-rails",
+       "commit": "c6edca1b",
+       "merged": true,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/model_subway_1970s/aisle/20261211T051801Z.webp",
+       "thumb": "img/model_subway_1970s/aisle/20261211T051801Z.t.webp",
+       "at": "2026-12-11T05:18:01+00:00",
+       "branch": "codex/car-grab-rails",
+       "commit": "c6edca1b",
+       "merged": true,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/model_subway_1970s/aisle/20261203T161212Z.webp",
+       "thumb": "img/model_subway_1970s/aisle/20261203T161212Z.t.webp",
+       "at": "2026-12-03T16:12:12+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "car-lab"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "model_subway_modern",
+   "title": "Subway Car: Modern",
+   "group": "Cars",
+   "updated": "2026-12-11T05:40:41+00:00",
+   "stale": {
+    "commits": 1,
+    "at": "2026-12-11T00:53:38-05:00",
+    "change": "Passenger cars: fewer, chunkier grab rails, inboard and off the windows (#1189)"
+   },
+   "angles": [
+    {
+     "id": "outside",
+     "title": "Outside, front three-quarter",
+     "main": 3,
+     "versions": [
+      {
+       "full": "img/model_subway_modern/outside/20261211T054041Z.webp",
+       "thumb": "img/model_subway_modern/outside/20261211T054041Z.t.webp",
+       "at": "2026-12-11T05:40:41+00:00",
+       "branch": "codex/car-grab-rails",
+       "commit": "c6edca1b",
+       "merged": true,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/model_subway_modern/outside/20261211T052132Z.webp",
+       "thumb": "img/model_subway_modern/outside/20261211T052132Z.t.webp",
+       "at": "2026-12-11T05:21:32+00:00",
+       "branch": "codex/car-grab-rails",
+       "commit": "c6edca1b",
+       "merged": true,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/model_subway_modern/outside/20261211T051801Z.webp",
+       "thumb": "img/model_subway_modern/outside/20261211T051801Z.t.webp",
+       "at": "2026-12-11T05:18:01+00:00",
+       "branch": "codex/car-grab-rails",
+       "commit": "c6edca1b",
+       "merged": true,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/model_subway_modern/outside/20261203T161212Z.webp",
+       "thumb": "img/model_subway_modern/outside/20261203T161212Z.t.webp",
+       "at": "2026-12-03T16:12:12+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "car-lab"
+      }
+     ]
+    },
+    {
+     "id": "side",
+     "title": "Broadside",
+     "main": 3,
+     "versions": [
+      {
+       "full": "img/model_subway_modern/side/20261211T054041Z.webp",
+       "thumb": "img/model_subway_modern/side/20261211T054041Z.t.webp",
+       "at": "2026-12-11T05:40:41+00:00",
+       "branch": "codex/car-grab-rails",
+       "commit": "c6edca1b",
+       "merged": true,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/model_subway_modern/side/20261211T052132Z.webp",
+       "thumb": "img/model_subway_modern/side/20261211T052132Z.t.webp",
+       "at": "2026-12-11T05:21:32+00:00",
+       "branch": "codex/car-grab-rails",
+       "commit": "c6edca1b",
+       "merged": true,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/model_subway_modern/side/20261211T051801Z.webp",
+       "thumb": "img/model_subway_modern/side/20261211T051801Z.t.webp",
+       "at": "2026-12-11T05:18:01+00:00",
+       "branch": "codex/car-grab-rails",
+       "commit": "c6edca1b",
+       "merged": true,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/model_subway_modern/side/20261203T161212Z.webp",
+       "thumb": "img/model_subway_modern/side/20261203T161212Z.t.webp",
+       "at": "2026-12-03T16:12:12+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "car-lab"
+      }
+     ]
+    },
+    {
+     "id": "aisle",
+     "title": "Inside, down the aisle",
+     "main": 3,
+     "versions": [
+      {
+       "full": "img/model_subway_modern/aisle/20261211T054041Z.webp",
+       "thumb": "img/model_subway_modern/aisle/20261211T054041Z.t.webp",
+       "at": "2026-12-11T05:40:41+00:00",
+       "branch": "codex/car-grab-rails",
+       "commit": "c6edca1b",
+       "merged": true,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/model_subway_modern/aisle/20261211T052132Z.webp",
+       "thumb": "img/model_subway_modern/aisle/20261211T052132Z.t.webp",
+       "at": "2026-12-11T05:21:32+00:00",
+       "branch": "codex/car-grab-rails",
+       "commit": "c6edca1b",
+       "merged": true,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/model_subway_modern/aisle/20261211T051801Z.webp",
+       "thumb": "img/model_subway_modern/aisle/20261211T051801Z.t.webp",
+       "at": "2026-12-11T05:18:01+00:00",
+       "branch": "codex/car-grab-rails",
+       "commit": "c6edca1b",
+       "merged": true,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/model_subway_modern/aisle/20261203T161212Z.webp",
+       "thumb": "img/model_subway_modern/aisle/20261203T161212Z.t.webp",
+       "at": "2026-12-03T16:12:12+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "car-lab"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "model_metro_tube",
+   "title": "Tube Car (London)",
+   "group": "Cars",
+   "updated": "2026-12-11T05:40:41+00:00",
+   "stale": {
+    "commits": 1,
+    "at": "2026-12-11T00:53:38-05:00",
+    "change": "Passenger cars: fewer, chunkier grab rails, inboard and off the windows (#1189)"
+   },
+   "angles": [
+    {
+     "id": "outside",
+     "title": "Outside, front three-quarter",
+     "main": 3,
+     "versions": [
+      {
+       "full": "img/model_metro_tube/outside/20261211T054041Z.webp",
+       "thumb": "img/model_metro_tube/outside/20261211T054041Z.t.webp",
+       "at": "2026-12-11T05:40:41+00:00",
+       "branch": "codex/car-grab-rails",
+       "commit": "c6edca1b",
+       "merged": true,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/model_metro_tube/outside/20261211T052132Z.webp",
+       "thumb": "img/model_metro_tube/outside/20261211T052132Z.t.webp",
+       "at": "2026-12-11T05:21:32+00:00",
+       "branch": "codex/car-grab-rails",
+       "commit": "c6edca1b",
+       "merged": true,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/model_metro_tube/outside/20261211T051801Z.webp",
+       "thumb": "img/model_metro_tube/outside/20261211T051801Z.t.webp",
+       "at": "2026-12-11T05:18:01+00:00",
+       "branch": "codex/car-grab-rails",
+       "commit": "c6edca1b",
+       "merged": true,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/model_metro_tube/outside/20261203T161212Z.webp",
+       "thumb": "img/model_metro_tube/outside/20261203T161212Z.t.webp",
+       "at": "2026-12-03T16:12:12+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "car-lab"
+      }
+     ]
+    },
+    {
+     "id": "side",
+     "title": "Broadside",
+     "main": 3,
+     "versions": [
+      {
+       "full": "img/model_metro_tube/side/20261211T054041Z.webp",
+       "thumb": "img/model_metro_tube/side/20261211T054041Z.t.webp",
+       "at": "2026-12-11T05:40:41+00:00",
+       "branch": "codex/car-grab-rails",
+       "commit": "c6edca1b",
+       "merged": true,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/model_metro_tube/side/20261211T052132Z.webp",
+       "thumb": "img/model_metro_tube/side/20261211T052132Z.t.webp",
+       "at": "2026-12-11T05:21:32+00:00",
+       "branch": "codex/car-grab-rails",
+       "commit": "c6edca1b",
+       "merged": true,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/model_metro_tube/side/20261211T051801Z.webp",
+       "thumb": "img/model_metro_tube/side/20261211T051801Z.t.webp",
+       "at": "2026-12-11T05:18:01+00:00",
+       "branch": "codex/car-grab-rails",
+       "commit": "c6edca1b",
+       "merged": true,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/model_metro_tube/side/20261203T161212Z.webp",
+       "thumb": "img/model_metro_tube/side/20261203T161212Z.t.webp",
+       "at": "2026-12-03T16:12:12+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "car-lab"
+      }
+     ]
+    },
+    {
+     "id": "aisle",
+     "title": "Inside, down the aisle",
+     "main": 3,
+     "versions": [
+      {
+       "full": "img/model_metro_tube/aisle/20261211T054041Z.webp",
+       "thumb": "img/model_metro_tube/aisle/20261211T054041Z.t.webp",
+       "at": "2026-12-11T05:40:41+00:00",
+       "branch": "codex/car-grab-rails",
+       "commit": "c6edca1b",
+       "merged": true,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/model_metro_tube/aisle/20261211T052132Z.webp",
+       "thumb": "img/model_metro_tube/aisle/20261211T052132Z.t.webp",
+       "at": "2026-12-11T05:21:32+00:00",
+       "branch": "codex/car-grab-rails",
+       "commit": "c6edca1b",
+       "merged": true,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/model_metro_tube/aisle/20261211T051801Z.webp",
+       "thumb": "img/model_metro_tube/aisle/20261211T051801Z.t.webp",
+       "at": "2026-12-11T05:18:01+00:00",
+       "branch": "codex/car-grab-rails",
+       "commit": "c6edca1b",
+       "merged": true,
+       "dirty": true,
+       "pr": null,
+       "tool": "car-lab"
+      },
+      {
+       "full": "img/model_metro_tube/aisle/20261203T161212Z.webp",
+       "thumb": "img/model_metro_tube/aisle/20261203T161212Z.t.webp",
+       "at": "2026-12-03T16:12:12+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "car-lab"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "box_car",
+   "title": "Boxcar",
+   "group": "Freight",
+   "updated": "2026-12-03T16:12:12+00:00",
+   "stale": {
+    "commits": 1,
+    "at": "2026-12-04T15:27:51Z",
+    "change": "Add heavy load carry mechanics and car clearance checks (#1100)"
+   },
+   "angles": [
+    {
+     "id": "outside",
+     "title": "Outside, front three-quarter",
+     "main": 0,
+     "versions": [
+      {
+       "full": "img/box_car/outside/20261203T161212Z.webp",
+       "thumb": "img/box_car/outside/20261203T161212Z.t.webp",
+       "at": "2026-12-03T16:12:12+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "car-lab"
+      }
+     ]
+    },
+    {
+     "id": "side",
+     "title": "Broadside",
+     "main": 0,
+     "versions": [
+      {
+       "full": "img/box_car/side/20261203T161212Z.webp",
+       "thumb": "img/box_car/side/20261203T161212Z.t.webp",
+       "at": "2026-12-03T16:12:12+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "car-lab"
+      }
+     ]
+    },
+    {
+     "id": "aisle",
+     "title": "Inside, down the aisle",
+     "main": 0,
+     "versions": [
+      {
+       "full": "img/box_car/aisle/20261203T161212Z.webp",
+       "thumb": "img/box_car/aisle/20261203T161212Z.t.webp",
+       "at": "2026-12-03T16:12:12+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "car-lab"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "flat_car",
+   "title": "Flatcar",
+   "group": "Freight",
+   "updated": "2026-12-03T16:12:12+00:00",
+   "stale": {
+    "commits": 1,
+    "at": "2026-12-04T15:27:51Z",
+    "change": "Add heavy load carry mechanics and car clearance checks (#1100)"
+   },
+   "angles": [
+    {
+     "id": "outside",
+     "title": "Outside, front three-quarter",
+     "main": 0,
+     "versions": [
+      {
+       "full": "img/flat_car/outside/20261203T161212Z.webp",
+       "thumb": "img/flat_car/outside/20261203T161212Z.t.webp",
+       "at": "2026-12-03T16:12:12+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "car-lab"
+      }
+     ]
+    },
+    {
+     "id": "side",
+     "title": "Broadside",
+     "main": 0,
+     "versions": [
+      {
+       "full": "img/flat_car/side/20261203T161212Z.webp",
+       "thumb": "img/flat_car/side/20261203T161212Z.t.webp",
+       "at": "2026-12-03T16:12:12+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "car-lab"
+      }
+     ]
+    },
+    {
+     "id": "aisle",
+     "title": "Inside, down the aisle",
+     "main": 0,
+     "versions": [
+      {
+       "full": "img/flat_car/aisle/20261203T161212Z.webp",
+       "thumb": "img/flat_car/aisle/20261203T161212Z.t.webp",
+       "at": "2026-12-03T16:12:12+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "car-lab"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "flat_car_catapult",
+   "title": "Flatcar with catapult",
+   "group": "Freight",
+   "updated": "2026-12-03T16:12:12+00:00",
+   "stale": {
+    "commits": 1,
+    "at": "2026-12-04T15:27:51Z",
+    "change": "Add heavy load carry mechanics and car clearance checks (#1100)"
+   },
+   "angles": [
+    {
+     "id": "outside",
+     "title": "Outside, front three-quarter",
+     "main": 0,
+     "versions": [
+      {
+       "full": "img/flat_car_catapult/outside/20261203T161212Z.webp",
+       "thumb": "img/flat_car_catapult/outside/20261203T161212Z.t.webp",
+       "at": "2026-12-03T16:12:12+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "car-lab"
+      }
+     ]
+    },
+    {
+     "id": "side",
+     "title": "Broadside",
+     "main": 0,
+     "versions": [
+      {
+       "full": "img/flat_car_catapult/side/20261203T161212Z.webp",
+       "thumb": "img/flat_car_catapult/side/20261203T161212Z.t.webp",
+       "at": "2026-12-03T16:12:12+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "car-lab"
+      }
+     ]
+    },
+    {
+     "id": "aisle",
+     "title": "Inside, down the aisle",
+     "main": 0,
+     "versions": [
+      {
+       "full": "img/flat_car_catapult/aisle/20261203T161212Z.webp",
+       "thumb": "img/flat_car_catapult/aisle/20261203T161212Z.t.webp",
+       "at": "2026-12-03T16:12:12+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "car-lab"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "flat_car_trebuchet",
+   "title": "Flatcar with trebuchet",
+   "group": "Freight",
+   "updated": "2026-12-03T16:12:12+00:00",
+   "stale": {
+    "commits": 1,
+    "at": "2026-12-04T15:27:51Z",
+    "change": "Add heavy load carry mechanics and car clearance checks (#1100)"
+   },
+   "angles": [
+    {
+     "id": "outside",
+     "title": "Outside, front three-quarter",
+     "main": 0,
+     "versions": [
+      {
+       "full": "img/flat_car_trebuchet/outside/20261203T161212Z.webp",
+       "thumb": "img/flat_car_trebuchet/outside/20261203T161212Z.t.webp",
+       "at": "2026-12-03T16:12:12+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "car-lab"
+      }
+     ]
+    },
+    {
+     "id": "side",
+     "title": "Broadside",
+     "main": 0,
+     "versions": [
+      {
+       "full": "img/flat_car_trebuchet/side/20261203T161212Z.webp",
+       "thumb": "img/flat_car_trebuchet/side/20261203T161212Z.t.webp",
+       "at": "2026-12-03T16:12:12+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "car-lab"
+      }
+     ]
+    },
+    {
+     "id": "aisle",
+     "title": "Inside, down the aisle",
+     "main": 0,
+     "versions": [
+      {
+       "full": "img/flat_car_trebuchet/aisle/20261203T161212Z.webp",
+       "thumb": "img/flat_car_trebuchet/aisle/20261203T161212Z.t.webp",
+       "at": "2026-12-03T16:12:12+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "car-lab"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "region-alpine",
+   "title": "Alpine",
+   "group": "Regions",
+   "updated": "2026-12-03T16:13:12+00:00",
+   "stale": null,
+   "angles": [
+    {
+     "id": "drone",
+     "title": "Drone, diagonal",
+     "main": 0,
+     "versions": [
+      {
+       "full": "img/region-alpine/drone/20261203T161312Z.webp",
+       "thumb": "img/region-alpine/drone/20261203T161312Z.t.webp",
+       "at": "2026-12-03T16:13:12+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "lookbook"
+      }
+     ]
+    },
+    {
+     "id": "across",
+     "title": "Across at the train",
+     "main": 0,
+     "versions": [
+      {
+       "full": "img/region-alpine/across/20261203T161312Z.webp",
+       "thumb": "img/region-alpine/across/20261203T161312Z.t.webp",
+       "at": "2026-12-03T16:13:12+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "lookbook"
+      }
+     ]
+    },
+    {
+     "id": "window",
+     "title": "Out the window",
+     "main": 0,
+     "versions": [
+      {
+       "full": "img/region-alpine/window/20261203T161312Z.webp",
+       "thumb": "img/region-alpine/window/20261203T161312Z.t.webp",
+       "at": "2026-12-03T16:13:12+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "lookbook"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "region-atlantis",
+   "title": "Atlantis",
+   "group": "Regions",
+   "updated": "2026-12-03T16:14:03+00:00",
+   "stale": null,
+   "angles": [
+    {
+     "id": "drone",
+     "title": "Drone, diagonal",
+     "main": 0,
+     "versions": [
+      {
+       "full": "img/region-atlantis/drone/20261203T161403Z.webp",
+       "thumb": "img/region-atlantis/drone/20261203T161403Z.t.webp",
+       "at": "2026-12-03T16:14:03+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "lookbook"
+      }
+     ]
+    },
+    {
+     "id": "across",
+     "title": "Across at the train",
+     "main": 0,
+     "versions": [
+      {
+       "full": "img/region-atlantis/across/20261203T161403Z.webp",
+       "thumb": "img/region-atlantis/across/20261203T161403Z.t.webp",
+       "at": "2026-12-03T16:14:03+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "lookbook"
+      }
+     ]
+    },
+    {
+     "id": "window",
+     "title": "Out the window",
+     "main": 0,
+     "versions": [
+      {
+       "full": "img/region-atlantis/window/20261203T161403Z.webp",
+       "thumb": "img/region-atlantis/window/20261203T161403Z.t.webp",
+       "at": "2026-12-03T16:14:03+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "lookbook"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "region-badlands",
+   "title": "Badlands",
+   "group": "Regions",
+   "updated": "2026-12-03T16:13:12+00:00",
+   "stale": null,
+   "angles": [
+    {
+     "id": "drone",
+     "title": "Drone, diagonal",
+     "main": 0,
+     "versions": [
+      {
+       "full": "img/region-badlands/drone/20261203T161312Z.webp",
+       "thumb": "img/region-badlands/drone/20261203T161312Z.t.webp",
+       "at": "2026-12-03T16:13:12+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "lookbook"
+      }
+     ]
+    },
+    {
+     "id": "across",
+     "title": "Across at the train",
+     "main": 0,
+     "versions": [
+      {
+       "full": "img/region-badlands/across/20261203T161312Z.webp",
+       "thumb": "img/region-badlands/across/20261203T161312Z.t.webp",
+       "at": "2026-12-03T16:13:12+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "lookbook"
+      }
+     ]
+    },
+    {
+     "id": "window",
+     "title": "Out the window",
+     "main": 0,
+     "versions": [
+      {
+       "full": "img/region-badlands/window/20261203T161312Z.webp",
+       "thumb": "img/region-badlands/window/20261203T161312Z.t.webp",
+       "at": "2026-12-03T16:13:12+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "lookbook"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "region-greatriver",
+   "title": "Great River",
+   "group": "Regions",
+   "updated": "2026-12-03T16:15:03+00:00",
+   "stale": null,
+   "angles": [
+    {
+     "id": "drone",
+     "title": "Drone, diagonal",
+     "main": 0,
+     "versions": [
+      {
+       "full": "img/region-greatriver/drone/20261203T161503Z.webp",
+       "thumb": "img/region-greatriver/drone/20261203T161503Z.t.webp",
+       "at": "2026-12-03T16:15:03+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "lookbook"
+      }
+     ]
+    },
+    {
+     "id": "across",
+     "title": "Across at the train",
+     "main": 0,
+     "versions": [
+      {
+       "full": "img/region-greatriver/across/20261203T161503Z.webp",
+       "thumb": "img/region-greatriver/across/20261203T161503Z.t.webp",
+       "at": "2026-12-03T16:15:03+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "lookbook"
+      }
+     ]
+    },
+    {
+     "id": "window",
+     "title": "Out the window",
+     "main": 0,
+     "versions": [
+      {
+       "full": "img/region-greatriver/window/20261203T161503Z.webp",
+       "thumb": "img/region-greatriver/window/20261203T161503Z.t.webp",
+       "at": "2026-12-03T16:15:03+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "lookbook"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "region-lofoten",
+   "title": "Lofoten",
+   "group": "Regions",
+   "updated": "2026-12-03T16:15:03+00:00",
+   "stale": null,
+   "angles": [
+    {
+     "id": "drone",
+     "title": "Drone, diagonal",
+     "main": 0,
+     "versions": [
+      {
+       "full": "img/region-lofoten/drone/20261203T161503Z.webp",
+       "thumb": "img/region-lofoten/drone/20261203T161503Z.t.webp",
+       "at": "2026-12-03T16:15:03+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "lookbook"
+      }
+     ]
+    },
+    {
+     "id": "across",
+     "title": "Across at the train",
+     "main": 0,
+     "versions": [
+      {
+       "full": "img/region-lofoten/across/20261203T161503Z.webp",
+       "thumb": "img/region-lofoten/across/20261203T161503Z.t.webp",
+       "at": "2026-12-03T16:15:03+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "lookbook"
+      }
+     ]
+    },
+    {
+     "id": "window",
+     "title": "Out the window",
+     "main": 0,
+     "versions": [
+      {
+       "full": "img/region-lofoten/window/20261203T161503Z.webp",
+       "thumb": "img/region-lofoten/window/20261203T161503Z.t.webp",
+       "at": "2026-12-03T16:15:03+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "lookbook"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "region-paine",
+   "title": "Paine",
+   "group": "Regions",
+   "updated": "2026-12-03T16:15:43+00:00",
+   "stale": null,
+   "angles": [
+    {
+     "id": "drone",
+     "title": "Drone, diagonal",
+     "main": 0,
+     "versions": [
+      {
+       "full": "img/region-paine/drone/20261203T161543Z.webp",
+       "thumb": "img/region-paine/drone/20261203T161543Z.t.webp",
+       "at": "2026-12-03T16:15:43+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "lookbook"
+      }
+     ]
+    },
+    {
+     "id": "across",
+     "title": "Across at the train",
+     "main": 0,
+     "versions": [
+      {
+       "full": "img/region-paine/across/20261203T161543Z.webp",
+       "thumb": "img/region-paine/across/20261203T161543Z.t.webp",
+       "at": "2026-12-03T16:15:43+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "lookbook"
+      }
+     ]
+    },
+    {
+     "id": "window",
+     "title": "Out the window",
+     "main": 0,
+     "versions": [
+      {
+       "full": "img/region-paine/window/20261203T161543Z.webp",
+       "thumb": "img/region-paine/window/20261203T161543Z.t.webp",
+       "at": "2026-12-03T16:15:43+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "lookbook"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "region-swiss",
+   "title": "Swiss",
+   "group": "Regions",
+   "updated": "2026-12-03T16:15:43+00:00",
+   "stale": null,
+   "angles": [
+    {
+     "id": "drone",
+     "title": "Drone, diagonal",
+     "main": 0,
+     "versions": [
+      {
+       "full": "img/region-swiss/drone/20261203T161543Z.webp",
+       "thumb": "img/region-swiss/drone/20261203T161543Z.t.webp",
+       "at": "2026-12-03T16:15:43+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "lookbook"
+      }
+     ]
+    },
+    {
+     "id": "across",
+     "title": "Across at the train",
+     "main": 0,
+     "versions": [
+      {
+       "full": "img/region-swiss/across/20261203T161543Z.webp",
+       "thumb": "img/region-swiss/across/20261203T161543Z.t.webp",
+       "at": "2026-12-03T16:15:43+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "lookbook"
+      }
+     ]
+    },
+    {
+     "id": "window",
+     "title": "Out the window",
+     "main": 0,
+     "versions": [
+      {
+       "full": "img/region-swiss/window/20261203T161543Z.webp",
+       "thumb": "img/region-swiss/window/20261203T161543Z.t.webp",
+       "at": "2026-12-03T16:15:43+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "lookbook"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "region-tornadoalley",
+   "title": "Tornado Alley",
+   "group": "Regions",
+   "updated": "2026-12-03T16:15:03+00:00",
+   "stale": null,
+   "angles": [
+    {
+     "id": "drone",
+     "title": "Drone, diagonal",
+     "main": 0,
+     "versions": [
+      {
+       "full": "img/region-tornadoalley/drone/20261203T161503Z.webp",
+       "thumb": "img/region-tornadoalley/drone/20261203T161503Z.t.webp",
+       "at": "2026-12-03T16:15:03+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "lookbook"
+      }
+     ]
+    },
+    {
+     "id": "across",
+     "title": "Across at the train",
+     "main": 0,
+     "versions": [
+      {
+       "full": "img/region-tornadoalley/across/20261203T161503Z.webp",
+       "thumb": "img/region-tornadoalley/across/20261203T161503Z.t.webp",
+       "at": "2026-12-03T16:15:03+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "lookbook"
+      }
+     ]
+    },
+    {
+     "id": "window",
+     "title": "Out the window",
+     "main": 0,
+     "versions": [
+      {
+       "full": "img/region-tornadoalley/window/20261203T161503Z.webp",
+       "thumb": "img/region-tornadoalley/window/20261203T161503Z.t.webp",
+       "at": "2026-12-03T16:15:03+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "lookbook"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "region-volcanic",
+   "title": "Volcanic",
+   "group": "Regions",
+   "updated": "2026-12-11T02:13:09+00:00",
+   "stale": null,
+   "angles": [
+    {
+     "id": "drone",
+     "title": "Drone, diagonal",
+     "main": 0,
+     "versions": [
+      {
+       "full": "img/region-volcanic/drone/20261211T021309Z.webp",
+       "thumb": "img/region-volcanic/drone/20261211T021309Z.t.webp",
+       "at": "2026-12-11T02:13:09+00:00",
+       "branch": "codex/water",
+       "commit": "e07c4bcb",
+       "merged": true,
+       "dirty": false,
+       "pr": 44,
+       "tool": "lookbook"
+      },
+      {
+       "full": "img/region-volcanic/drone/20261211T010429Z.webp",
+       "thumb": "img/region-volcanic/drone/20261211T010429Z.t.webp",
+       "at": "2026-12-11T01:04:29+00:00",
+       "branch": "detached",
+       "commit": "cf1cbf49",
+       "merged": false,
+       "dirty": false,
+       "pr": null,
+       "tool": "lookbook"
+      },
+      {
+       "full": "img/region-volcanic/drone/20261203T161403Z.webp",
+       "thumb": "img/region-volcanic/drone/20261203T161403Z.t.webp",
+       "at": "2026-12-03T16:14:03+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "lookbook"
+      }
+     ]
+    },
+    {
+     "id": "across",
+     "title": "Across at the train",
+     "main": 0,
+     "versions": [
+      {
+       "full": "img/region-volcanic/across/20261211T021309Z.webp",
+       "thumb": "img/region-volcanic/across/20261211T021309Z.t.webp",
+       "at": "2026-12-11T02:13:09+00:00",
+       "branch": "codex/water",
+       "commit": "e07c4bcb",
+       "merged": true,
+       "dirty": false,
+       "pr": 44,
+       "tool": "lookbook"
+      },
+      {
+       "full": "img/region-volcanic/across/20261211T010429Z.webp",
+       "thumb": "img/region-volcanic/across/20261211T010429Z.t.webp",
+       "at": "2026-12-11T01:04:29+00:00",
+       "branch": "detached",
+       "commit": "cf1cbf49",
+       "merged": false,
+       "dirty": false,
+       "pr": null,
+       "tool": "lookbook"
+      },
+      {
+       "full": "img/region-volcanic/across/20261203T161403Z.webp",
+       "thumb": "img/region-volcanic/across/20261203T161403Z.t.webp",
+       "at": "2026-12-03T16:14:03+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "lookbook"
+      }
+     ]
+    },
+    {
+     "id": "window",
+     "title": "Out the window",
+     "main": 0,
+     "versions": [
+      {
+       "full": "img/region-volcanic/window/20261211T021309Z.webp",
+       "thumb": "img/region-volcanic/window/20261211T021309Z.t.webp",
+       "at": "2026-12-11T02:13:09+00:00",
+       "branch": "codex/water",
+       "commit": "e07c4bcb",
+       "merged": true,
+       "dirty": false,
+       "pr": 44,
+       "tool": "lookbook"
+      },
+      {
+       "full": "img/region-volcanic/window/20261211T010429Z.webp",
+       "thumb": "img/region-volcanic/window/20261211T010429Z.t.webp",
+       "at": "2026-12-11T01:04:29+00:00",
+       "branch": "detached",
+       "commit": "cf1cbf49",
+       "merged": false,
+       "dirty": false,
+       "pr": null,
+       "tool": "lookbook"
+      },
+      {
+       "full": "img/region-volcanic/window/20261203T161403Z.webp",
+       "thumb": "img/region-volcanic/window/20261203T161403Z.t.webp",
+       "at": "2026-12-03T16:14:03+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "lookbook"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "region-wetlands",
+   "title": "Wetlands",
+   "group": "Regions",
+   "updated": "2026-12-03T16:14:03+00:00",
+   "stale": null,
+   "angles": [
+    {
+     "id": "drone",
+     "title": "Drone, diagonal",
+     "main": 0,
+     "versions": [
+      {
+       "full": "img/region-wetlands/drone/20261203T161403Z.webp",
+       "thumb": "img/region-wetlands/drone/20261203T161403Z.t.webp",
+       "at": "2026-12-03T16:14:03+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "lookbook"
+      }
+     ]
+    },
+    {
+     "id": "across",
+     "title": "Across at the train",
+     "main": 0,
+     "versions": [
+      {
+       "full": "img/region-wetlands/across/20261203T161403Z.webp",
+       "thumb": "img/region-wetlands/across/20261203T161403Z.t.webp",
+       "at": "2026-12-03T16:14:03+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "lookbook"
+      }
+     ]
+    },
+    {
+     "id": "window",
+     "title": "Out the window",
+     "main": 0,
+     "versions": [
+      {
+       "full": "img/region-wetlands/window/20261203T161403Z.webp",
+       "thumb": "img/region-wetlands/window/20261203T161403Z.t.webp",
+       "at": "2026-12-03T16:14:03+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "lookbook"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "region-yosemite",
+   "title": "Yosemite",
+   "group": "Regions",
+   "updated": "2026-12-03T16:13:12+00:00",
+   "stale": null,
+   "angles": [
+    {
+     "id": "drone",
+     "title": "Drone, diagonal",
+     "main": 0,
+     "versions": [
+      {
+       "full": "img/region-yosemite/drone/20261203T161312Z.webp",
+       "thumb": "img/region-yosemite/drone/20261203T161312Z.t.webp",
+       "at": "2026-12-03T16:13:12+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "lookbook"
+      }
+     ]
+    },
+    {
+     "id": "across",
+     "title": "Across at the train",
+     "main": 0,
+     "versions": [
+      {
+       "full": "img/region-yosemite/across/20261203T161312Z.webp",
+       "thumb": "img/region-yosemite/across/20261203T161312Z.t.webp",
+       "at": "2026-12-03T16:13:12+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "lookbook"
+      }
+     ]
+    },
+    {
+     "id": "window",
+     "title": "Out the window",
+     "main": 0,
+     "versions": [
+      {
+       "full": "img/region-yosemite/window/20261203T161312Z.webp",
+       "thumb": "img/region-yosemite/window/20261203T161312Z.t.webp",
+       "at": "2026-12-03T16:13:12+00:00",
+       "branch": "codex/look-board",
+       "commit": "c22d3e9f",
+       "merged": true,
+       "dirty": false,
+       "pr": 1080,
+       "tool": "lookbook"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "published": "2026-12-11T17:04:20+00:00"
+}
